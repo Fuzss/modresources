@@ -3,16 +3,16 @@
   <groupId>fuzs.multiloader.multiloader-convention-plugins-fabric-like</groupId>
   <artifactId>fuzs.multiloader.multiloader-convention-plugins-fabric-like.gradle.plugin</artifactId>
   <versioning>
-    <lastUpdated>20261112211826</lastUpdated>
+    <lastUpdated>20261208223030</lastUpdated>
     <snapshot>
-      <timestamp>20261112.211826</timestamp>
-      <buildNumber>23</buildNumber>
+      <timestamp>20261208.223030</timestamp>
+      <buildNumber>24</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>1.1-20261112.211826-23</value>
-        <updated>20261112211826</updated>
+        <value>1.1-20261208.223030-24</value>
+        <updated>20261208223030</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>
