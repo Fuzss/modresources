@@ -1,0 +1,153 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "fuzs.forgeconfigapiport",
+    "module": "forgeconfigapiport-fabric",
+    "version": "26.4.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.electronwill.night-config",
+          "module": "core",
+          "version": {
+            "requires": "3.9.0"
+          }
+        },
+        {
+          "group": "com.electronwill.night-config",
+          "module": "toml",
+          "version": {
+            "requires": "3.9.0"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.169.2+26.4"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "forgeconfigapiport-fabric-26.4.0.jar",
+          "url": "forgeconfigapiport-fabric-26.4.0.jar",
+          "size": 607907,
+          "sha512": "5582a504475fd6ad9c226bfe35cc7edac6b6058c2fb625445510d388aaf21adcb06e095dfe710fbd3f62ff6613306f71ae21df743274173a0044d5bc2e922e4d",
+          "sha256": "74e83fde13e9ab277b4e7109b67e82daf9a22c35b641189115c6c41900100774",
+          "sha1": "3ba49eb9ce1dc3f98acccdb7ec74475a3330ff09",
+          "md5": "c4fa37992a0e562b997882e2b01e7a44"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.20.1"
+          }
+        },
+        {
+          "group": "com.electronwill.night-config",
+          "module": "core",
+          "version": {
+            "requires": "3.9.0"
+          }
+        },
+        {
+          "group": "com.electronwill.night-config",
+          "module": "toml",
+          "version": {
+            "requires": "3.9.0"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.169.2+26.4"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "forgeconfigapiport-fabric-26.4.0.jar",
+          "url": "forgeconfigapiport-fabric-26.4.0.jar",
+          "size": 607907,
+          "sha512": "5582a504475fd6ad9c226bfe35cc7edac6b6058c2fb625445510d388aaf21adcb06e095dfe710fbd3f62ff6613306f71ae21df743274173a0044d5bc2e922e4d",
+          "sha256": "74e83fde13e9ab277b4e7109b67e82daf9a22c35b641189115c6c41900100774",
+          "sha1": "3ba49eb9ce1dc3f98acccdb7ec74475a3330ff09",
+          "md5": "c4fa37992a0e562b997882e2b01e7a44"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "forgeconfigapiport-fabric-26.4.0-sources.jar",
+          "url": "forgeconfigapiport-fabric-26.4.0-sources.jar",
+          "size": 106266,
+          "sha512": "4441a5586221a2beb508a04e00a0366908567df23bc583c663cae6a0e12fa5ee2da5f3cf292096a2f8926124b2c4679e06e6e419d062c2e14a2985259a62ebf5",
+          "sha256": "31a19ef5e0b573b6b09a7700c38c31320df3a53e58c8ae9b827434215ff45ef5",
+          "sha1": "fa960910b99402cad0a23dc44165fdd8f51404a7",
+          "md5": "aa9b90a3b163590515772764addddab7"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "forgeconfigapiport-fabric-26.4.0-javadoc.jar",
+          "url": "forgeconfigapiport-fabric-26.4.0-javadoc.jar",
+          "size": 4559848,
+          "sha512": "aa836894acf5c8236a3df07c3b5331286e53f7e7c296cd82d7784e01e1ac09e0370cdc2a34629a40c2572ae42cc43de1f62ac7cccd53af5cfa6c242c21621975",
+          "sha256": "d4393d24e1e9a6c5a42578de878642f09cdda429e1c14764dab76531477f78c4",
+          "sha1": "790d33bfb94dc6665944f1bd4dfedeb27b6dd76d",
+          "md5": "5313552d46c2631365144cbc9c286d25"
+        }
+      ]
+    }
+  ]
+}
