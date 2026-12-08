@@ -3,8 +3,8 @@
   <groupId>fuzs.multiloader.multiloader-convention-plugins-fabric-like-remap</groupId>
   <artifactId>fuzs.multiloader.multiloader-convention-plugins-fabric-like-remap.gradle.plugin</artifactId>
   <versioning>
-    <latest>1.1-SNAPSHOT</latest>
-    <release>1.1.41</release>
+    <latest>1.2-SNAPSHOT</latest>
+    <release>1.2.0</release>
     <versions>
       <version>1.1.23</version>
       <version>1.1-SNAPSHOT</version>
@@ -26,7 +26,9 @@
       <version>1.1.39</version>
       <version>1.1.40</version>
       <version>1.1.41</version>
+      <version>1.2.0</version>
+      <version>1.2-SNAPSHOT</version>
     </versions>
-    <lastUpdated>20261112211828</lastUpdated>
+    <lastUpdated>20261208210446</lastUpdated>
   </versioning>
 </metadata>
