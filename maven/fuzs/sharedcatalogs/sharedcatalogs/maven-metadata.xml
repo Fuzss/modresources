@@ -3,8 +3,8 @@
   <groupId>fuzs.sharedcatalogs</groupId>
   <artifactId>sharedcatalogs</artifactId>
   <versioning>
-    <latest>26.3-SNAPSHOT</latest>
-    <release>26.3-v23</release>
+    <latest>26.4-SNAPSHOT</latest>
+    <release>26.4-v1</release>
     <versions>
       <version>1.20-v1</version>
       <version>1.20-v2</version>
@@ -387,7 +387,9 @@
       <version>26.3-v21</version>
       <version>26.3-v22</version>
       <version>26.3-v23</version>
+      <version>26.4-v1</version>
+      <version>26.4-SNAPSHOT</version>
     </versions>
-    <lastUpdated>20261125092928</lastUpdated>
+    <lastUpdated>20261208115849</lastUpdated>
   </versioning>
 </metadata>

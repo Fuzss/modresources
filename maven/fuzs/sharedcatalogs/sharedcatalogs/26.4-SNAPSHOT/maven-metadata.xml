@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata modelVersion="1.1.0">
+  <groupId>fuzs.sharedcatalogs</groupId>
+  <artifactId>sharedcatalogs</artifactId>
+  <versioning>
+    <lastUpdated>20261208115847</lastUpdated>
+    <snapshot>
+      <timestamp>20261208.115847</timestamp>
+      <buildNumber>1</buildNumber>
+    </snapshot>
+    <snapshotVersions>
+      <snapshotVersion>
+        <extension>module</extension>
+        <value>26.4-20261208.115847-1</value>
+        <updated>20261208115847</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>toml</extension>
+        <value>26.4-20261208.115847-1</value>
+        <updated>20261208115847</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>pom</extension>
+        <value>26.4-20261208.115847-1</value>
+        <updated>20261208115847</updated>
+      </snapshotVersion>
+    </snapshotVersions>
+  </versioning>
+  <version>26.4-SNAPSHOT</version>
+</metadata>
