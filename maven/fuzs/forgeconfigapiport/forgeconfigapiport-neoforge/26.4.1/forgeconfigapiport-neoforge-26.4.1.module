@@ -1,0 +1,117 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "fuzs.forgeconfigapiport",
+    "module": "forgeconfigapiport-neoforge",
+    "version": "26.4.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "forgeconfigapiport-neoforge-26.4.1.jar",
+          "url": "forgeconfigapiport-neoforge-26.4.1.jar",
+          "size": 82168,
+          "sha512": "70d561a2ccb58924372772d7ff2ac4c131dfaa973b8565faf1e2fd48499245cc0cc872c41a947f63cd6e6ea665684fc5e5270c59ad41041d8ae6cc9b5ab3ab67",
+          "sha256": "7cf54f1bb68a7e34a8f7ab783d68a542e604c9eb39ade8d5a03a63c013c09a9d",
+          "sha1": "5a90676c9530498dd361fda37263214fbbeb140c",
+          "md5": "271f90f45e8f0716a224d59db7a56924"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "forgeconfigapiport-neoforge-26.4.1.jar",
+          "url": "forgeconfigapiport-neoforge-26.4.1.jar",
+          "size": 82168,
+          "sha512": "70d561a2ccb58924372772d7ff2ac4c131dfaa973b8565faf1e2fd48499245cc0cc872c41a947f63cd6e6ea665684fc5e5270c59ad41041d8ae6cc9b5ab3ab67",
+          "sha256": "7cf54f1bb68a7e34a8f7ab783d68a542e604c9eb39ade8d5a03a63c013c09a9d",
+          "sha1": "5a90676c9530498dd361fda37263214fbbeb140c",
+          "md5": "271f90f45e8f0716a224d59db7a56924"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "forgeconfigapiport-neoforge-26.4.1-sources.jar",
+          "url": "forgeconfigapiport-neoforge-26.4.1-sources.jar",
+          "size": 46508,
+          "sha512": "4bf712c0d94e9ac31c560bfd5053634dd5584a2c0f8b458210865d496ca58113f5ffe9d787704fdccf8e1731819418d3d20ef0c05d30bfca566cec5c26451886",
+          "sha256": "34d8dcf345b9f52ef96033ba891ce628a4111d22b3fb971a4816a62ff7203bd9",
+          "sha1": "f1ee2a11a44860854a7dc7d75fdafb3ca1c2605e",
+          "md5": "77250975d9d4a824a54dc4f234672f57"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "forgeconfigapiport-neoforge-26.4.1-javadoc.jar",
+          "url": "forgeconfigapiport-neoforge-26.4.1-javadoc.jar",
+          "size": 4292565,
+          "sha512": "b266abecbf81b730c75404888a61e1fc9e450126ba68120ff968d02314844b54aff5da73c334fc228d51a364100455642cd7a0bc493c5d1502df8bde31e0cde0",
+          "sha256": "0bc9c3233bcfd4334f85a758226419f177f4ea7f9db299955bd2b4513d09d7c1",
+          "sha1": "a6eda063124734b94ace89d0f386258c73d8d931",
+          "md5": "07ca8e4cc3d98add9ad7614ea070ecbb"
+        }
+      ]
+    },
+    {
+      "name": "accessTransformersElements",
+      "attributes": {
+        "org.gradle.category": "accesstransformer"
+      },
+      "files": [
+        {
+          "name": "forgeconfigapiport-neoforge-26.4.1-accesstransformer.cfg",
+          "url": "forgeconfigapiport-neoforge-26.4.1-accesstransformer.cfg",
+          "size": 0,
+          "sha512": "cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+          "md5": "d41d8cd98f00b204e9800998ecf8427e"
+        }
+      ]
+    }
+  ]
+}

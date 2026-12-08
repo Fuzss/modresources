@@ -1,0 +1,133 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "fuzs.forgeconfigapiport",
+    "module": "forgeconfigapiport-common-neoforgeapi",
+    "version": "26.4.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.electronwill.night-config",
+          "module": "core",
+          "version": {
+            "requires": "3.9.0"
+          }
+        },
+        {
+          "group": "com.electronwill.night-config",
+          "module": "toml",
+          "version": {
+            "requires": "3.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "forgeconfigapiport-common-neoforgeapi-26.4.1.jar",
+          "url": "forgeconfigapiport-common-neoforgeapi-26.4.1.jar",
+          "size": 67672,
+          "sha512": "9cad8b2941e73f5e74f4da701a2fff710f8a670c0f86444b9c37d4eab1e06b77edd37b10b658d1d76063d056f6a6747e02639e9878e7162da714ea060c6db4b8",
+          "sha256": "8a48e12ba4c71b8b879f9cc6b298194c06995a2cb64457e03606e6eab08edc26",
+          "sha1": "61dc2af75ff49e50a5c264fc7e31cfa64e575f05",
+          "md5": "065d7af5bc9c0bb99028818d8eb1fe1c"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "forgeconfigapiport-common-neoforgeapi-26.4.1.jar",
+          "url": "forgeconfigapiport-common-neoforgeapi-26.4.1.jar",
+          "size": 67672,
+          "sha512": "9cad8b2941e73f5e74f4da701a2fff710f8a670c0f86444b9c37d4eab1e06b77edd37b10b658d1d76063d056f6a6747e02639e9878e7162da714ea060c6db4b8",
+          "sha256": "8a48e12ba4c71b8b879f9cc6b298194c06995a2cb64457e03606e6eab08edc26",
+          "sha1": "61dc2af75ff49e50a5c264fc7e31cfa64e575f05",
+          "md5": "065d7af5bc9c0bb99028818d8eb1fe1c"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "forgeconfigapiport-common-neoforgeapi-26.4.1-sources.jar",
+          "url": "forgeconfigapiport-common-neoforgeapi-26.4.1-sources.jar",
+          "size": 42398,
+          "sha512": "09fb8d5bb436ce476911dd19e28b129bdf6dcaca33187cef0bb5cc346e55a429226ac85109e5609b22bcd80c920d0998a9f71186d44f352e58aa8b809123446b",
+          "sha256": "f9114b7a070ff3154eb3779e17783c6c8cdd2080e930690dd1ca95d03db50d3f",
+          "sha1": "f2d432b536dbd681d3893d845646027d9f5528e6",
+          "md5": "d342c5ee9a7bb0ba0f79ae4bea21982e"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "forgeconfigapiport-common-neoforgeapi-26.4.1-javadoc.jar",
+          "url": "forgeconfigapiport-common-neoforgeapi-26.4.1-javadoc.jar",
+          "size": 4259279,
+          "sha512": "4ddbcf0b729253d9f9554151c8777f8a1f0ae8e4960da7389791a7033bce2f245a5b25d6fe0e5e9fc734e2ef735a23a55bfeada7ba0829ff8ad34353db7846c0",
+          "sha256": "c11ce96a2e279241a6409d5ebb482ebf45d3e80cdc1be31eb9492a2efef568e1",
+          "sha1": "e1655e246e82901f001207756e9ab89b83b5ba4c",
+          "md5": "b19e6f69726d0a4d748482ce9f01fad5"
+        }
+      ]
+    },
+    {
+      "name": "accessTransformersElements",
+      "attributes": {
+        "org.gradle.category": "accesstransformer"
+      },
+      "files": [
+        {
+          "name": "forgeconfigapiport-common-neoforgeapi-26.4.1-accesstransformer.cfg",
+          "url": "forgeconfigapiport-common-neoforgeapi-26.4.1-accesstransformer.cfg",
+          "size": 0,
+          "sha512": "cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+          "md5": "d41d8cd98f00b204e9800998ecf8427e"
+        }
+      ]
+    }
+  ]
+}
