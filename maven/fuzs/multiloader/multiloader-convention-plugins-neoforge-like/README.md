@@ -8,7 +8,7 @@
 <summary>Latest</summary>
 
 - [1.1.42](./fuzs.multiloader.multiloader-convention-plugins-neoforge-like.gradle.plugin/1.1.42)
-- [1.2.0](./fuzs.multiloader.multiloader-convention-plugins-neoforge-like.gradle.plugin/1.2.0)
+- [1.2.1](./fuzs.multiloader.multiloader-convention-plugins-neoforge-like.gradle.plugin/1.2.1)
 </details>
 
 <details>
@@ -60,6 +60,7 @@
 - [1.1.42](./fuzs.multiloader.multiloader-convention-plugins-neoforge-like.gradle.plugin/1.1.42)
 - [1.2-SNAPSHOT](./fuzs.multiloader.multiloader-convention-plugins-neoforge-like.gradle.plugin/1.2-SNAPSHOT)
 - [1.2.0](./fuzs.multiloader.multiloader-convention-plugins-neoforge-like.gradle.plugin/1.2.0)
+- [1.2.1](./fuzs.multiloader.multiloader-convention-plugins-neoforge-like.gradle.plugin/1.2.1)
 </details>
 
 </details>
