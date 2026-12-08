@@ -8,7 +8,7 @@
 <summary>Latest</summary>
 
 - [1.0.18](./fuzs.multiloader.multiloader-convention-plugins-core.gradle.plugin/1.0.18)
-- [1.1.41](./fuzs.multiloader.multiloader-convention-plugins-core.gradle.plugin/1.1.41)
+- [1.1.42](./fuzs.multiloader.multiloader-convention-plugins-core.gradle.plugin/1.1.42)
 - [1.2.0](./fuzs.multiloader.multiloader-convention-plugins-core.gradle.plugin/1.2.0)
 </details>
 
@@ -75,6 +75,7 @@
 - [1.1.39](./fuzs.multiloader.multiloader-convention-plugins-core.gradle.plugin/1.1.39)
 - [1.1.40](./fuzs.multiloader.multiloader-convention-plugins-core.gradle.plugin/1.1.40)
 - [1.1.41](./fuzs.multiloader.multiloader-convention-plugins-core.gradle.plugin/1.1.41)
+- [1.1.42](./fuzs.multiloader.multiloader-convention-plugins-core.gradle.plugin/1.1.42)
 - [1.2-SNAPSHOT](./fuzs.multiloader.multiloader-convention-plugins-core.gradle.plugin/1.2-SNAPSHOT)
 - [1.2.0](./fuzs.multiloader.multiloader-convention-plugins-core.gradle.plugin/1.2.0)
 </details>

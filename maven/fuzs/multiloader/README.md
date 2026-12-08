@@ -8,7 +8,7 @@
 <summary>Latest</summary>
 
 - [1.0.18](./multiloader-convention-plugins/1.0.18)
-- [1.1.41](./multiloader-convention-plugins/1.1.41)
+- [1.1.42](./multiloader-convention-plugins/1.1.42)
 - [1.2.0](./multiloader-convention-plugins/1.2.0)
 </details>
 
@@ -75,6 +75,7 @@
 - [1.1.39](./multiloader-convention-plugins/1.1.39)
 - [1.1.40](./multiloader-convention-plugins/1.1.40)
 - [1.1.41](./multiloader-convention-plugins/1.1.41)
+- [1.1.42](./multiloader-convention-plugins/1.1.42)
 - [1.2-SNAPSHOT](./multiloader-convention-plugins/1.2-SNAPSHOT)
 - [1.2.0](./multiloader-convention-plugins/1.2.0)
 </details>
