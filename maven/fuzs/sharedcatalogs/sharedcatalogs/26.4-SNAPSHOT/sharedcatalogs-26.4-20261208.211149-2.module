@@ -1,0 +1,36 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "fuzs.sharedcatalogs",
+    "module": "sharedcatalogs",
+    "version": "26.4-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.5.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "versionCatalogElements",
+      "attributes": {
+        "org.gradle.category": "platform",
+        "org.gradle.usage": "version-catalog"
+      },
+      "files": [
+        {
+          "name": "sharedcatalogs-26.4-SNAPSHOT.toml",
+          "url": "sharedcatalogs-26.4-SNAPSHOT.toml",
+          "size": 2235,
+          "sha512": "31e0d84f9f0df4060d90056e46c96c6534c3b985d77bc7b9cff2b61cd489670e32fe5b9badf57c603e8aa7e60a79cceb3c75ae032d3679aee1fc4e87bf9ff56f",
+          "sha256": "4307ae9bdfa538db13af83691a9cde6c0539f138d65a6651693950bfe962cf8f",
+          "sha1": "cb26c38234c13ad7867de3fde11639f9f7642826",
+          "md5": "a5aeb5c85dccfdb615eede866a600cc6"
+        }
+      ]
+    }
+  ]
+}
