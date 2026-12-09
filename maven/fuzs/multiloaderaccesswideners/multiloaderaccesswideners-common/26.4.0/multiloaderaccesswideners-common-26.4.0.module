@@ -1,0 +1,117 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "fuzs.multiloaderaccesswideners",
+    "module": "multiloaderaccesswideners-common",
+    "version": "26.4.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "multiloaderaccesswideners-common-26.4.0.jar",
+          "url": "multiloaderaccesswideners-common-26.4.0.jar",
+          "size": 19674,
+          "sha512": "9e0327e95e4a9d7b9e10e42ca99be36e953244cc7645c0e89f493af05d58ab66812f45cc6ddb93e567a677083b02e8be60ebaaa5ee5423324e45c9cb7ceee584",
+          "sha256": "e490cfdc6b80f537483b1e93ea4ad311073018be586b0d5f74926edcd22f3ac6",
+          "sha1": "5c93a841c9b7a47ebbe9d908b5f4299ca06f8b65",
+          "md5": "d52aa9b769fbeeaca9b89f3eea09e420"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "multiloaderaccesswideners-common-26.4.0.jar",
+          "url": "multiloaderaccesswideners-common-26.4.0.jar",
+          "size": 19674,
+          "sha512": "9e0327e95e4a9d7b9e10e42ca99be36e953244cc7645c0e89f493af05d58ab66812f45cc6ddb93e567a677083b02e8be60ebaaa5ee5423324e45c9cb7ceee584",
+          "sha256": "e490cfdc6b80f537483b1e93ea4ad311073018be586b0d5f74926edcd22f3ac6",
+          "sha1": "5c93a841c9b7a47ebbe9d908b5f4299ca06f8b65",
+          "md5": "d52aa9b769fbeeaca9b89f3eea09e420"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "multiloaderaccesswideners-common-26.4.0-sources.jar",
+          "url": "multiloaderaccesswideners-common-26.4.0-sources.jar",
+          "size": 19455,
+          "sha512": "33f781aa1be24c66f87e26fa6caa68b85fbf84adf376e10bde835d19a4fdea2cc8e41e48fd6a56eac96a80c3ecd9b5f0a64872f6bdda5c7622595d422bf0f69c",
+          "sha256": "a6e9ef6f1b91be334cfbdc9c8bb087292a12779495f465179ef452ea3cf684ee",
+          "sha1": "95c1b49aba3babf47711ffcd513f8cb396077dcb",
+          "md5": "f3bff180add9f0442a167740d056ec7e"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "multiloaderaccesswideners-common-26.4.0-javadoc.jar",
+          "url": "multiloaderaccesswideners-common-26.4.0-javadoc.jar",
+          "size": 6873,
+          "sha512": "bc64ec6e23e388f4c7b7133f536bc794579ad0a5ffd356de8a9228223d51de66ad2f3af37688a4fda1289ebd6c44d76bd16f623ae71186be3ace427be238915c",
+          "sha256": "90c8a58d3f4a256696dd8328a4931a3058ffb6150b149e928b5c5e18121b68d2",
+          "sha1": "e15c5efa30d34206ef7332273faffb6e934be8ef",
+          "md5": "4ec953d652ef7055409657123f7b6c6a"
+        }
+      ]
+    },
+    {
+      "name": "accessTransformersElements",
+      "attributes": {
+        "org.gradle.category": "accesstransformer"
+      },
+      "files": [
+        {
+          "name": "multiloaderaccesswideners-common-26.4.0-accesstransformer.cfg",
+          "url": "multiloaderaccesswideners-common-26.4.0-accesstransformer.cfg",
+          "size": 70995,
+          "sha512": "5f1683d9b0b504f872a398dc2d24d464a8ea5a2c4d44014de4c8ad8bd259947ed357ddd53e09fdd078f7097aa1e72407fe358e8322c7f60d1dc15fc0f60308b5",
+          "sha256": "31c031643200745512af0ac2d1f6cdf7a2fa95d80a9258b65c88e2a70ea898ac",
+          "sha1": "4fea3316f00e2b9d2fdbdee220507071f92eded1",
+          "md5": "806080d915e429eb0848869a382af848"
+        }
+      ]
+    }
+  ]
+}
