@@ -7,8 +7,8 @@
 <details open>
 <summary>Latest</summary>
 
-- [1.1.42](./fuzs.multiloader.multiloader-convention-plugins-fabric-like.gradle.plugin/1.1.42)
-- [1.2.1](./fuzs.multiloader.multiloader-convention-plugins-fabric-like.gradle.plugin/1.2.1)
+- [1.1.43](./fuzs.multiloader.multiloader-convention-plugins-fabric-like.gradle.plugin/1.1.43)
+- [1.2.2](./fuzs.multiloader.multiloader-convention-plugins-fabric-like.gradle.plugin/1.2.2)
 </details>
 
 <details>
@@ -39,9 +39,11 @@
 - [1.1.40](./fuzs.multiloader.multiloader-convention-plugins-fabric-like.gradle.plugin/1.1.40)
 - [1.1.41](./fuzs.multiloader.multiloader-convention-plugins-fabric-like.gradle.plugin/1.1.41)
 - [1.1.42](./fuzs.multiloader.multiloader-convention-plugins-fabric-like.gradle.plugin/1.1.42)
+- [1.1.43](./fuzs.multiloader.multiloader-convention-plugins-fabric-like.gradle.plugin/1.1.43)
 - [1.2-SNAPSHOT](./fuzs.multiloader.multiloader-convention-plugins-fabric-like.gradle.plugin/1.2-SNAPSHOT)
 - [1.2.0](./fuzs.multiloader.multiloader-convention-plugins-fabric-like.gradle.plugin/1.2.0)
 - [1.2.1](./fuzs.multiloader.multiloader-convention-plugins-fabric-like.gradle.plugin/1.2.1)
+- [1.2.2](./fuzs.multiloader.multiloader-convention-plugins-fabric-like.gradle.plugin/1.2.2)
 </details>
 
 </details>
