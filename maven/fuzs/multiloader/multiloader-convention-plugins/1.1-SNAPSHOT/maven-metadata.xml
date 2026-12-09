@@ -3,27 +3,27 @@
   <groupId>fuzs.multiloader</groupId>
   <artifactId>multiloader-convention-plugins</artifactId>
   <versioning>
-    <lastUpdated>20261208223030</lastUpdated>
+    <lastUpdated>20261209104002</lastUpdated>
     <snapshot>
-      <timestamp>20261208.223030</timestamp>
-      <buildNumber>43</buildNumber>
+      <timestamp>20261209.104002</timestamp>
+      <buildNumber>44</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
-        <extension>pom</extension>
-        <value>1.1-20261208.223030-43</value>
-        <updated>20261208223030</updated>
-      </snapshotVersion>
-      <snapshotVersion>
         <extension>jar</extension>
-        <value>1.1-20261208.223030-43</value>
-        <updated>20261208223030</updated>
+        <value>1.1-20261209.104002-44</value>
+        <updated>20261209104002</updated>
       </snapshotVersion>
       <snapshotVersion>
         <classifier>sources</classifier>
         <extension>jar</extension>
-        <value>1.1-20261208.223030-43</value>
-        <updated>20261208223030</updated>
+        <value>1.1-20261209.104002-44</value>
+        <updated>20261209104002</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>pom</extension>
+        <value>1.1-20261209.104002-44</value>
+        <updated>20261209104002</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>
