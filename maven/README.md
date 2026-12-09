@@ -3090,6 +3090,7 @@
 - [26.1.2](./fuzs/multiloaderaccesswideners/multiloaderaccesswideners-common/26.1.2)
 - [26.2.0](./fuzs/multiloaderaccesswideners/multiloaderaccesswideners-common/26.2.0)
 - [26.3.0](./fuzs/multiloaderaccesswideners/multiloaderaccesswideners-common/26.3.0)
+- [26.4.0](./fuzs/multiloaderaccesswideners/multiloaderaccesswideners-common/26.4.0)
 </details>
 
 <details>
@@ -3106,6 +3107,7 @@
 - [26.1.2](./fuzs/multiloaderaccesswideners/multiloaderaccesswideners-common/26.1.2)
 - [26.2.0](./fuzs/multiloaderaccesswideners/multiloaderaccesswideners-common/26.2.0)
 - [26.3.0](./fuzs/multiloaderaccesswideners/multiloaderaccesswideners-common/26.3.0)
+- [26.4.0](./fuzs/multiloaderaccesswideners/multiloaderaccesswideners-common/26.4.0)
 </details>
 
 </details>
