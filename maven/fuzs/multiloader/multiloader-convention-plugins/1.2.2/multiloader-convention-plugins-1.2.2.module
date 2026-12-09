@@ -1,0 +1,142 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "fuzs.multiloader",
+    "module": "multiloader-convention-plugins",
+    "version": "1.2.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "multiloader-convention-plugins-1.2.2.jar",
+          "url": "multiloader-convention-plugins-1.2.2.jar",
+          "size": 2462356,
+          "sha512": "39f30b8ada1603d28a9ea07cca5de82c915d9168d3a341522af9fd92f505ab9245e1347075044796785da4e85146e05f44b8d286d190bcab9121b58559bf1411",
+          "sha256": "425a30b5ed39252be621179eaa47a659fb2e3c96eaea885c6bbc4a7ff2d258d9",
+          "sha1": "ed24cd03b836fd951c0f98439e6b229704d19c37",
+          "md5": "8900d67fa33c2d30e4f64c413051d4f3"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.gradle.toolchains.foojay-resolver-convention",
+          "module": "org.gradle.toolchains.foojay-resolver-convention.gradle.plugin",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "com.akuleshov7",
+          "module": "ktoml-core",
+          "version": {
+            "requires": "0.7.1"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-loom",
+          "module": "net.fabricmc.fabric-loom.gradle.plugin",
+          "version": {
+            "requires": "1.19-SNAPSHOT"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-loom-remap",
+          "module": "net.fabricmc.fabric-loom-remap.gradle.plugin",
+          "version": {
+            "requires": "1.19-SNAPSHOT"
+          }
+        },
+        {
+          "group": "net.neoforged.moddev",
+          "module": "net.neoforged.moddev.gradle.plugin",
+          "version": {
+            "requires": "2.0.150"
+          }
+        },
+        {
+          "group": "me.modmuss50.mod-publish-plugin",
+          "module": "me.modmuss50.mod-publish-plugin.gradle.plugin",
+          "version": {
+            "requires": "2.2.1"
+          }
+        },
+        {
+          "group": "com.diffplug.spotless",
+          "module": "com.diffplug.spotless.gradle.plugin",
+          "version": {
+            "requires": "8.12.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "multiloader-convention-plugins-1.2.2.jar",
+          "url": "multiloader-convention-plugins-1.2.2.jar",
+          "size": 2462356,
+          "sha512": "39f30b8ada1603d28a9ea07cca5de82c915d9168d3a341522af9fd92f505ab9245e1347075044796785da4e85146e05f44b8d286d190bcab9121b58559bf1411",
+          "sha256": "425a30b5ed39252be621179eaa47a659fb2e3c96eaea885c6bbc4a7ff2d258d9",
+          "sha1": "ed24cd03b836fd951c0f98439e6b229704d19c37",
+          "md5": "8900d67fa33c2d30e4f64c413051d4f3"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "multiloader-convention-plugins-1.2.2-sources.jar",
+          "url": "multiloader-convention-plugins-1.2.2-sources.jar",
+          "size": 1190209,
+          "sha512": "9423eef62ae887b219a42af4bc4627028cb85e6f04e9d1b8813c195763855ebebe644821357730144fb9e62a893d80509c8e44958f58f11d88699d9ebe0ec440",
+          "sha256": "7869dd272436f8c677163bdf1d2a9a6fcc8a5071429c283fc33f9bb3da289d3c",
+          "sha1": "685c09c1d0eb76e830fbc78f63a71ce4928665e9",
+          "md5": "0b31e734e3528e9eedc9cd1fc1be35f4"
+        }
+      ]
+    }
+  ]
+}
