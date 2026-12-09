@@ -28,7 +28,7 @@
 - [26.1-v18](./sharedcatalogs/26.1-v18)
 - [26.2-v9](./sharedcatalogs/26.2-v9)
 - [26.3-v23](./sharedcatalogs/26.3-v23)
-- [26.4-v2](./sharedcatalogs/26.4-v2)
+- [26.4-v3](./sharedcatalogs/26.4-v3)
 </details>
 
 <details>
@@ -418,6 +418,7 @@
 - [26.4-SNAPSHOT](./sharedcatalogs/26.4-SNAPSHOT)
 - [26.4-v1](./sharedcatalogs/26.4-v1)
 - [26.4-v2](./sharedcatalogs/26.4-v2)
+- [26.4-v3](./sharedcatalogs/26.4-v3)
 </details>
 
 </details>
