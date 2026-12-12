@@ -3131,6 +3131,7 @@
 - [26.1.0](./fuzs/multiloaderdataextensions/multiloaderdataextensions-common/26.1.0)
 - [26.2.0](./fuzs/multiloaderdataextensions/multiloaderdataextensions-common/26.2.0)
 - [26.3.1](./fuzs/multiloaderdataextensions/multiloaderdataextensions-common/26.3.1)
+- [26.4.0](./fuzs/multiloaderdataextensions/multiloaderdataextensions-common/26.4.0)
 </details>
 
 <details>
@@ -3140,6 +3141,7 @@
 - [26.2.0](./fuzs/multiloaderdataextensions/multiloaderdataextensions-common/26.2.0)
 - [26.3.0](./fuzs/multiloaderdataextensions/multiloaderdataextensions-common/26.3.0)
 - [26.3.1](./fuzs/multiloaderdataextensions/multiloaderdataextensions-common/26.3.1)
+- [26.4.0](./fuzs/multiloaderdataextensions/multiloaderdataextensions-common/26.4.0)
 </details>
 
 ### [`multiloaderdataextensions-fabric`](./fuzs/multiloaderdataextensions/multiloaderdataextensions-fabric)
@@ -3149,6 +3151,7 @@
 - [26.1.0](./fuzs/multiloaderdataextensions/multiloaderdataextensions-fabric/26.1.0)
 - [26.2.0](./fuzs/multiloaderdataextensions/multiloaderdataextensions-fabric/26.2.0)
 - [26.3.1](./fuzs/multiloaderdataextensions/multiloaderdataextensions-fabric/26.3.1)
+- [26.4.0](./fuzs/multiloaderdataextensions/multiloaderdataextensions-fabric/26.4.0)
 </details>
 
 <details>
@@ -3158,6 +3161,7 @@
 - [26.2.0](./fuzs/multiloaderdataextensions/multiloaderdataextensions-fabric/26.2.0)
 - [26.3.0](./fuzs/multiloaderdataextensions/multiloaderdataextensions-fabric/26.3.0)
 - [26.3.1](./fuzs/multiloaderdataextensions/multiloaderdataextensions-fabric/26.3.1)
+- [26.4.0](./fuzs/multiloaderdataextensions/multiloaderdataextensions-fabric/26.4.0)
 </details>
 
 ### [`multiloaderdataextensions-neoforge`](./fuzs/multiloaderdataextensions/multiloaderdataextensions-neoforge)
@@ -3167,6 +3171,7 @@
 - [26.1.0](./fuzs/multiloaderdataextensions/multiloaderdataextensions-neoforge/26.1.0)
 - [26.2.0](./fuzs/multiloaderdataextensions/multiloaderdataextensions-neoforge/26.2.0)
 - [26.3.1](./fuzs/multiloaderdataextensions/multiloaderdataextensions-neoforge/26.3.1)
+- [26.4.0](./fuzs/multiloaderdataextensions/multiloaderdataextensions-neoforge/26.4.0)
 </details>
 
 <details>
@@ -3176,6 +3181,7 @@
 - [26.2.0](./fuzs/multiloaderdataextensions/multiloaderdataextensions-neoforge/26.2.0)
 - [26.3.0](./fuzs/multiloaderdataextensions/multiloaderdataextensions-neoforge/26.3.0)
 - [26.3.1](./fuzs/multiloaderdataextensions/multiloaderdataextensions-neoforge/26.3.1)
+- [26.4.0](./fuzs/multiloaderdataextensions/multiloaderdataextensions-neoforge/26.4.0)
 </details>
 
 </details>
