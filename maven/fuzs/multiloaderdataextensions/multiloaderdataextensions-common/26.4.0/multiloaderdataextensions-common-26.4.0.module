@@ -1,0 +1,117 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "fuzs.multiloaderdataextensions",
+    "module": "multiloaderdataextensions-common",
+    "version": "26.4.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "multiloaderdataextensions-common-26.4.0.jar",
+          "url": "multiloaderdataextensions-common-26.4.0.jar",
+          "size": 23369,
+          "sha512": "d0f9ac33219833d792321be59a307b031248edf14697ce3b163a659f16e6ea08dcce955c4cdba7d96df3f88589b9444e3a41d1650cb41e5442a030aea1dfaa7a",
+          "sha256": "9e00d7198a0b982407add0034bce4c1989cf3f9b52b5a5e5085502df5300a25b",
+          "sha1": "20323d571a080d4af662b0724c6ddd3e206c091c",
+          "md5": "8f37a278d6eb38e100e9cbe503434d5b"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "multiloaderdataextensions-common-26.4.0.jar",
+          "url": "multiloaderdataextensions-common-26.4.0.jar",
+          "size": 23369,
+          "sha512": "d0f9ac33219833d792321be59a307b031248edf14697ce3b163a659f16e6ea08dcce955c4cdba7d96df3f88589b9444e3a41d1650cb41e5442a030aea1dfaa7a",
+          "sha256": "9e00d7198a0b982407add0034bce4c1989cf3f9b52b5a5e5085502df5300a25b",
+          "sha1": "20323d571a080d4af662b0724c6ddd3e206c091c",
+          "md5": "8f37a278d6eb38e100e9cbe503434d5b"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "multiloaderdataextensions-common-26.4.0-sources.jar",
+          "url": "multiloaderdataextensions-common-26.4.0-sources.jar",
+          "size": 20477,
+          "sha512": "5885aef298db0c1ded35f81afbad9b1401d69fdcc7b54c13dc4465d4bd017e44eb820774f2348007622970c4969b132c7d1b19382aab6d217ec999200542ae4b",
+          "sha256": "35a3f6ac82d8be47d3811d7b3f7f01688a78ad162d26231189673596788d7152",
+          "sha1": "9aa18ed415fe0069de59a0831c5a098ea489d7df",
+          "md5": "ecc39574e89c6a2b7eaa3bac9b8f9cdf"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "multiloaderdataextensions-common-26.4.0-javadoc.jar",
+          "url": "multiloaderdataextensions-common-26.4.0-javadoc.jar",
+          "size": 4188093,
+          "sha512": "a9c42fc21273e03ea1e1c591072622e0bdcff6fe59aaf55b227f176fa3e03f0bb0a3ca2803c12eb3ccf2dbc3d2de4f1419c98b9c840206d645a60ed5c2fc2b11",
+          "sha256": "9ffd4dedb7f03bb0d1528493ba1d54c8162e4be3c7da18b435c355177d2ce7ce",
+          "sha1": "ea6aa31316f08ea9f6453dbdc2d880964a1f8884",
+          "md5": "bbc6b4297ab74dfa9e52b92c8e465777"
+        }
+      ]
+    },
+    {
+      "name": "accessTransformersElements",
+      "attributes": {
+        "org.gradle.category": "accesstransformer"
+      },
+      "files": [
+        {
+          "name": "multiloaderdataextensions-common-26.4.0-accesstransformer.cfg",
+          "url": "multiloaderdataextensions-common-26.4.0-accesstransformer.cfg",
+          "size": 0,
+          "sha512": "cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+          "md5": "d41d8cd98f00b204e9800998ecf8427e"
+        }
+      ]
+    }
+  ]
+}
