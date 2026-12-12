@@ -601,7 +601,7 @@
 - [26.1.5](./fuzs/forgeconfigapiport/forgeconfigapiport-common/26.1.5)
 - [26.2.1](./fuzs/forgeconfigapiport/forgeconfigapiport-common/26.2.1)
 - [26.3.1](./fuzs/forgeconfigapiport/forgeconfigapiport-common/26.3.1)
-- [26.4.1](./fuzs/forgeconfigapiport/forgeconfigapiport-common/26.4.1)
+- [26.4.2](./fuzs/forgeconfigapiport/forgeconfigapiport-common/26.4.2)
 </details>
 
 <details>
@@ -697,6 +697,7 @@
 - [26.3.1](./fuzs/forgeconfigapiport/forgeconfigapiport-common/26.3.1)
 - [26.4.0](./fuzs/forgeconfigapiport/forgeconfigapiport-common/26.4.0)
 - [26.4.1](./fuzs/forgeconfigapiport/forgeconfigapiport-common/26.4.1)
+- [26.4.2](./fuzs/forgeconfigapiport/forgeconfigapiport-common/26.4.2)
 </details>
 
 ### [`forgeconfigapiport-common-forgeapi`](./fuzs/forgeconfigapiport/forgeconfigapiport-common-forgeapi)
@@ -721,7 +722,7 @@
 - [26.1.5](./fuzs/forgeconfigapiport/forgeconfigapiport-common-forgeapi/26.1.5)
 - [26.2.1](./fuzs/forgeconfigapiport/forgeconfigapiport-common-forgeapi/26.2.1)
 - [26.3.1](./fuzs/forgeconfigapiport/forgeconfigapiport-common-forgeapi/26.3.1)
-- [26.4.1](./fuzs/forgeconfigapiport/forgeconfigapiport-common-forgeapi/26.4.1)
+- [26.4.2](./fuzs/forgeconfigapiport/forgeconfigapiport-common-forgeapi/26.4.2)
 </details>
 
 <details>
@@ -798,6 +799,7 @@
 - [26.3.1](./fuzs/forgeconfigapiport/forgeconfigapiport-common-forgeapi/26.3.1)
 - [26.4.0](./fuzs/forgeconfigapiport/forgeconfigapiport-common-forgeapi/26.4.0)
 - [26.4.1](./fuzs/forgeconfigapiport/forgeconfigapiport-common-forgeapi/26.4.1)
+- [26.4.2](./fuzs/forgeconfigapiport/forgeconfigapiport-common-forgeapi/26.4.2)
 </details>
 
 ### [`forgeconfigapiport-common-neoforgeapi`](./fuzs/forgeconfigapiport/forgeconfigapiport-common-neoforgeapi)
@@ -822,7 +824,7 @@
 - [26.1.5](./fuzs/forgeconfigapiport/forgeconfigapiport-common-neoforgeapi/26.1.5)
 - [26.2.1](./fuzs/forgeconfigapiport/forgeconfigapiport-common-neoforgeapi/26.2.1)
 - [26.3.1](./fuzs/forgeconfigapiport/forgeconfigapiport-common-neoforgeapi/26.3.1)
-- [26.4.1](./fuzs/forgeconfigapiport/forgeconfigapiport-common-neoforgeapi/26.4.1)
+- [26.4.2](./fuzs/forgeconfigapiport/forgeconfigapiport-common-neoforgeapi/26.4.2)
 </details>
 
 <details>
@@ -899,6 +901,7 @@
 - [26.3.1](./fuzs/forgeconfigapiport/forgeconfigapiport-common-neoforgeapi/26.3.1)
 - [26.4.0](./fuzs/forgeconfigapiport/forgeconfigapiport-common-neoforgeapi/26.4.0)
 - [26.4.1](./fuzs/forgeconfigapiport/forgeconfigapiport-common-neoforgeapi/26.4.1)
+- [26.4.2](./fuzs/forgeconfigapiport/forgeconfigapiport-common-neoforgeapi/26.4.2)
 </details>
 
 ### [`forgeconfigapiport-fabric`](./fuzs/forgeconfigapiport/forgeconfigapiport-fabric)
@@ -929,7 +932,7 @@
 - [26.1.5](./fuzs/forgeconfigapiport/forgeconfigapiport-fabric/26.1.5)
 - [26.2.1](./fuzs/forgeconfigapiport/forgeconfigapiport-fabric/26.2.1)
 - [26.3.1](./fuzs/forgeconfigapiport/forgeconfigapiport-fabric/26.3.1)
-- [26.4.1](./fuzs/forgeconfigapiport/forgeconfigapiport-fabric/26.4.1)
+- [26.4.2](./fuzs/forgeconfigapiport/forgeconfigapiport-fabric/26.4.2)
 </details>
 
 <details>
@@ -1031,6 +1034,7 @@
 - [26.3.1](./fuzs/forgeconfigapiport/forgeconfigapiport-fabric/26.3.1)
 - [26.4.0](./fuzs/forgeconfigapiport/forgeconfigapiport-fabric/26.4.0)
 - [26.4.1](./fuzs/forgeconfigapiport/forgeconfigapiport-fabric/26.4.1)
+- [26.4.2](./fuzs/forgeconfigapiport/forgeconfigapiport-fabric/26.4.2)
 </details>
 
 ### [`forgeconfigapiport-forge`](./fuzs/forgeconfigapiport/forgeconfigapiport-forge)
@@ -1055,6 +1059,7 @@
 - [26.1.5](./fuzs/forgeconfigapiport/forgeconfigapiport-forge/26.1.5)
 - [26.2.1](./fuzs/forgeconfigapiport/forgeconfigapiport-forge/26.2.1)
 - [26.3.1](./fuzs/forgeconfigapiport/forgeconfigapiport-forge/26.3.1)
+- [26.4.2](./fuzs/forgeconfigapiport/forgeconfigapiport-forge/26.4.2)
 </details>
 
 <details>
@@ -1111,6 +1116,7 @@
 - [26.1.5](./fuzs/forgeconfigapiport/forgeconfigapiport-forge/26.1.5)
 - [26.2.1](./fuzs/forgeconfigapiport/forgeconfigapiport-forge/26.2.1)
 - [26.3.1](./fuzs/forgeconfigapiport/forgeconfigapiport-forge/26.3.1)
+- [26.4.2](./fuzs/forgeconfigapiport/forgeconfigapiport-forge/26.4.2)
 </details>
 
 ### [`forgeconfigapiport-neoforge`](./fuzs/forgeconfigapiport/forgeconfigapiport-neoforge)
@@ -1135,7 +1141,7 @@
 - [26.1.5](./fuzs/forgeconfigapiport/forgeconfigapiport-neoforge/26.1.5)
 - [26.2.1](./fuzs/forgeconfigapiport/forgeconfigapiport-neoforge/26.2.1)
 - [26.3.1](./fuzs/forgeconfigapiport/forgeconfigapiport-neoforge/26.3.1)
-- [26.4.1](./fuzs/forgeconfigapiport/forgeconfigapiport-neoforge/26.4.1)
+- [26.4.2](./fuzs/forgeconfigapiport/forgeconfigapiport-neoforge/26.4.2)
 </details>
 
 <details>
@@ -1212,6 +1218,7 @@
 - [26.3.1](./fuzs/forgeconfigapiport/forgeconfigapiport-neoforge/26.3.1)
 - [26.4.0](./fuzs/forgeconfigapiport/forgeconfigapiport-neoforge/26.4.0)
 - [26.4.1](./fuzs/forgeconfigapiport/forgeconfigapiport-neoforge/26.4.1)
+- [26.4.2](./fuzs/forgeconfigapiport/forgeconfigapiport-neoforge/26.4.2)
 </details>
 
 </details>
