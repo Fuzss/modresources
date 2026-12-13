@@ -1,0 +1,125 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "fuzs.multiloaderdataextensions",
+    "module": "multiloaderdataextensions-fabric",
+    "version": "26.1.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.155.3+26.1.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "multiloaderdataextensions-fabric-26.1.1.jar",
+          "url": "multiloaderdataextensions-fabric-26.1.1.jar",
+          "size": 138310,
+          "sha512": "18bac8e1f9b3f4e913f5dbcded3a2d9cafdc654f26f81f854bbbe9e9e0bbab5f3fee369146e39a247ed27e888d809408902557dbbe08cbd6308e8d76e1d29866",
+          "sha256": "3201dc84e9c2e3322850ffdcef0770a84ec4251300ad62b5dc23192915a021f7",
+          "sha1": "ade1dffb1663393bd5e700094e20b549a6fae09f",
+          "md5": "5af869bd4632252f5362fe569666da01"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.19.5"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.155.3+26.1.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "multiloaderdataextensions-fabric-26.1.1.jar",
+          "url": "multiloaderdataextensions-fabric-26.1.1.jar",
+          "size": 138310,
+          "sha512": "18bac8e1f9b3f4e913f5dbcded3a2d9cafdc654f26f81f854bbbe9e9e0bbab5f3fee369146e39a247ed27e888d809408902557dbbe08cbd6308e8d76e1d29866",
+          "sha256": "3201dc84e9c2e3322850ffdcef0770a84ec4251300ad62b5dc23192915a021f7",
+          "sha1": "ade1dffb1663393bd5e700094e20b549a6fae09f",
+          "md5": "5af869bd4632252f5362fe569666da01"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "multiloaderdataextensions-fabric-26.1.1-sources.jar",
+          "url": "multiloaderdataextensions-fabric-26.1.1-sources.jar",
+          "size": 72342,
+          "sha512": "f9c67a93ceb4f2e002777e0056981c3947e95a550407e61e75c4b0e5eb63e13217467948f2528bebfaf665e4f74b3ae5981dcbef6c4c09716f9b5ae6c9bcfffd",
+          "sha256": "0a273dac8a5b18b10d4a19267f30f42b3f0ae75d0891408adb82d52a7e575ce0",
+          "sha1": "f41f84bec3841f4f5795f546965748af5793bf6e",
+          "md5": "6d2f346e356e84cd111670db254a7a4b"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "multiloaderdataextensions-fabric-26.1.1-javadoc.jar",
+          "url": "multiloaderdataextensions-fabric-26.1.1-javadoc.jar",
+          "size": 4415512,
+          "sha512": "7945166971de2b3801a5250bd21ec037430c597951e3bb8c0989c02ffd25d518158b9f6b419ae333db60112b10560f391e8e57fcda3800f7fe652b54d2ba913c",
+          "sha256": "5911ea317e11ec7d8fd8b00c3a8a2847c116f4f6ef6b493b6f7342ee9d831424",
+          "sha1": "a9f6690e1693c9d4bdd7fbcff2dddacea4faa073",
+          "md5": "6ca9bd6328e2d2a5af052ee95dde7d0d"
+        }
+      ]
+    }
+  ]
+}

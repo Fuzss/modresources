@@ -1,0 +1,117 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "fuzs.multiloaderdataextensions",
+    "module": "multiloaderdataextensions-neoforge",
+    "version": "26.1.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "multiloaderdataextensions-neoforge-26.1.1.jar",
+          "url": "multiloaderdataextensions-neoforge-26.1.1.jar",
+          "size": 32953,
+          "sha512": "bdb3297c2a83043b5096efcff36ec49a84ccb9b97b1f3a084f715a23eb69b7126b1bf7d4fc3914c339f7d0b1808216bd581f9630645f6571941f9265e3c9bd24",
+          "sha256": "10b3d28d27aa831c9f8a20d00f6afc7f470b7837630a0c61bf1bb31529098457",
+          "sha1": "f55ce26e3b4228dd456ea5f8d0ca25b1b8edef07",
+          "md5": "2de5592a6611a30af07ceb0537df8696"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "multiloaderdataextensions-neoforge-26.1.1.jar",
+          "url": "multiloaderdataextensions-neoforge-26.1.1.jar",
+          "size": 32953,
+          "sha512": "bdb3297c2a83043b5096efcff36ec49a84ccb9b97b1f3a084f715a23eb69b7126b1bf7d4fc3914c339f7d0b1808216bd581f9630645f6571941f9265e3c9bd24",
+          "sha256": "10b3d28d27aa831c9f8a20d00f6afc7f470b7837630a0c61bf1bb31529098457",
+          "sha1": "f55ce26e3b4228dd456ea5f8d0ca25b1b8edef07",
+          "md5": "2de5592a6611a30af07ceb0537df8696"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "multiloaderdataextensions-neoforge-26.1.1-sources.jar",
+          "url": "multiloaderdataextensions-neoforge-26.1.1-sources.jar",
+          "size": 25834,
+          "sha512": "b64fbe4f994d9bf8ab455d39248385d13a7709e0a9052d48d6be49f042b348236ced95b939d5cde06717d688fae164f85e2a973ccdeedd2e0c0da554f3e5bef1",
+          "sha256": "7e9f97c31c11b1228715e1ca471a72621df658eac88003866fd417c91769a88e",
+          "sha1": "43abd4dd37b63e119afac9b33ac932a7851144c6",
+          "md5": "36ab3a369bfee468ebb70c9d48a16f20"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "multiloaderdataextensions-neoforge-26.1.1-javadoc.jar",
+          "url": "multiloaderdataextensions-neoforge-26.1.1-javadoc.jar",
+          "size": 4216934,
+          "sha512": "252675ed0e4456b913a4b20addc241ed61c2f3167c0e36ba76e6a689db85fab45ded26957669f17b4a9ab45d00c5b1b133fbd913e8881a05b96749c88ba76d67",
+          "sha256": "35ffab283abd0e521a71c2f78a8825cde947070b1a96e74a7966b073f8f3ed00",
+          "sha1": "bb3d84c4f6f0564a49446970069c53ba60557ed4",
+          "md5": "d7075e1f1d38406b3534945966ab609e"
+        }
+      ]
+    },
+    {
+      "name": "accessTransformersElements",
+      "attributes": {
+        "org.gradle.category": "accesstransformer"
+      },
+      "files": [
+        {
+          "name": "multiloaderdataextensions-neoforge-26.1.1-accesstransformer.cfg",
+          "url": "multiloaderdataextensions-neoforge-26.1.1-accesstransformer.cfg",
+          "size": 0,
+          "sha512": "cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+          "md5": "d41d8cd98f00b204e9800998ecf8427e"
+        }
+      ]
+    }
+  ]
+}
