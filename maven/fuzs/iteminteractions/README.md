@@ -22,6 +22,7 @@
 - [26.1.10](./iteminteractions-common/26.1.10)
 - [26.2.2](./iteminteractions-common/26.2.2)
 - [26.3.5](./iteminteractions-common/26.3.5)
+- [26.4.0](./iteminteractions-common/26.4.0)
 </details>
 
 <details>
@@ -84,6 +85,7 @@
 - [26.3.3](./iteminteractions-common/26.3.3)
 - [26.3.4](./iteminteractions-common/26.3.4)
 - [26.3.5](./iteminteractions-common/26.3.5)
+- [26.4.0](./iteminteractions-common/26.4.0)
 </details>
 
 ### [`iteminteractions-fabric`](./iteminteractions-fabric)
@@ -105,6 +107,7 @@
 - [26.1.10](./iteminteractions-fabric/26.1.10)
 - [26.2.2](./iteminteractions-fabric/26.2.2)
 - [26.3.5](./iteminteractions-fabric/26.3.5)
+- [26.4.0](./iteminteractions-fabric/26.4.0)
 </details>
 
 <details>
@@ -167,6 +170,7 @@
 - [26.3.3](./iteminteractions-fabric/26.3.3)
 - [26.3.4](./iteminteractions-fabric/26.3.4)
 - [26.3.5](./iteminteractions-fabric/26.3.5)
+- [26.4.0](./iteminteractions-fabric/26.4.0)
 </details>
 
 ### [`iteminteractions-forge`](./iteminteractions-forge)
@@ -206,6 +210,7 @@
 - [26.1.10](./iteminteractions-neoforge/26.1.10)
 - [26.2.2](./iteminteractions-neoforge/26.2.2)
 - [26.3.5](./iteminteractions-neoforge/26.3.5)
+- [26.4.0](./iteminteractions-neoforge/26.4.0)
 </details>
 
 <details>
@@ -268,6 +273,7 @@
 - [26.3.3](./iteminteractions-neoforge/26.3.3)
 - [26.3.4](./iteminteractions-neoforge/26.3.4)
 - [26.3.5](./iteminteractions-neoforge/26.3.5)
+- [26.4.0](./iteminteractions-neoforge/26.4.0)
 </details>
 
 </details>
