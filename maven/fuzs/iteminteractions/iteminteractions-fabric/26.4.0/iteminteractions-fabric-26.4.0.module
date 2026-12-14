@@ -1,0 +1,139 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "fuzs.iteminteractions",
+    "module": "iteminteractions-fabric",
+    "version": "26.4.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.169.4+26.4"
+          }
+        },
+        {
+          "group": "fuzs.puzzleslib",
+          "module": "puzzleslib-fabric",
+          "version": {
+            "requires": "26.4.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "iteminteractions-fabric-26.4.0.jar",
+          "url": "iteminteractions-fabric-26.4.0.jar",
+          "size": 228198,
+          "sha512": "cfed74498ccb9ea054181beabec3f6574e8307bb252bac974eb9d4d46e0eff64d61753eccfec8fa7e4da445549b0d48152a21427b003eb2151eac4b29f1340e3",
+          "sha256": "28c960d3091449e8b32800b0cb7431e47a52d4b04189fc2152c98d9524d6b0e2",
+          "sha1": "087150ec7e3b0f94a586ee6cfd8dbfcb7754d894",
+          "md5": "7a8839b7c47481b7302654d06a290ec8"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.20.1"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.169.4+26.4"
+          }
+        },
+        {
+          "group": "fuzs.puzzleslib",
+          "module": "puzzleslib-fabric",
+          "version": {
+            "requires": "26.4.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "iteminteractions-fabric-26.4.0.jar",
+          "url": "iteminteractions-fabric-26.4.0.jar",
+          "size": 228198,
+          "sha512": "cfed74498ccb9ea054181beabec3f6574e8307bb252bac974eb9d4d46e0eff64d61753eccfec8fa7e4da445549b0d48152a21427b003eb2151eac4b29f1340e3",
+          "sha256": "28c960d3091449e8b32800b0cb7431e47a52d4b04189fc2152c98d9524d6b0e2",
+          "sha1": "087150ec7e3b0f94a586ee6cfd8dbfcb7754d894",
+          "md5": "7a8839b7c47481b7302654d06a290ec8"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "iteminteractions-fabric-26.4.0-sources.jar",
+          "url": "iteminteractions-fabric-26.4.0-sources.jar",
+          "size": 121598,
+          "sha512": "fdd67fe3689c3a61bb33e575a7f5b34300277a1fe3451c0586386e8514dd8aa7340eb52b9a14076ed5bbff9acf6455e32aefad22ca00543aec09550e513036db",
+          "sha256": "182f4e0603c91e733056d8f0bef49cedb75b0851850ef9758153ab7ee1a78717",
+          "sha1": "1177636646b4f01f42d353fdb4396325f6be30ad",
+          "md5": "ecc201d0085165535f75284ab40e76b6"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "iteminteractions-fabric-26.4.0-javadoc.jar",
+          "url": "iteminteractions-fabric-26.4.0-javadoc.jar",
+          "size": 4536271,
+          "sha512": "37e42c9a7e8cd0f5149a7dfaecda7a46bf9343f98fc2db71dd85abcc49a321c222b86564644d4a6a0f25c0f40ae54ab5dbf1e505c7eb51cf0949b4307c497290",
+          "sha256": "69bb00e1a8985d08d859aacaf88dc298783d74520df2be6d2358d5634777e04a",
+          "sha1": "9bbc7581312f26a4daf084189d4de3214e7585c9",
+          "md5": "9802df0410a08d4c4981f00c5bf25f84"
+        }
+      ]
+    }
+  ]
+}
