@@ -1,0 +1,135 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "fuzs.diagonalblocks",
+    "module": "diagonalblocks-neoforge",
+    "version": "26.4.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "fuzs.puzzleslib",
+          "module": "puzzleslib-neoforge",
+          "version": {
+            "requires": "26.4.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "diagonalblocks-neoforge-26.4.0.jar",
+          "url": "diagonalblocks-neoforge-26.4.0.jar",
+          "size": 125775,
+          "sha512": "2151c4ee2ddadca7da7d145114e45bcdea240f514ee7b679a6fc11ebcb1bff4b3c410ce8e66bdcbadf6fd9f2dda78fdb77262afb95cdb5034b3f1025fddf2536",
+          "sha256": "2e5865eedc9709be6681d2832326eb20efa8fefbdb0f9051f7908af8044af65e",
+          "sha1": "063b18b4a62d31801a4119a34599e2f4b6c5d4d2",
+          "md5": "1a4a75e8a39ca5fba692d7b8ffa5e51d"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "fuzs.puzzleslib",
+          "module": "puzzleslib-neoforge",
+          "version": {
+            "requires": "26.4.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "diagonalblocks-neoforge-26.4.0.jar",
+          "url": "diagonalblocks-neoforge-26.4.0.jar",
+          "size": 125775,
+          "sha512": "2151c4ee2ddadca7da7d145114e45bcdea240f514ee7b679a6fc11ebcb1bff4b3c410ce8e66bdcbadf6fd9f2dda78fdb77262afb95cdb5034b3f1025fddf2536",
+          "sha256": "2e5865eedc9709be6681d2832326eb20efa8fefbdb0f9051f7908af8044af65e",
+          "sha1": "063b18b4a62d31801a4119a34599e2f4b6c5d4d2",
+          "md5": "1a4a75e8a39ca5fba692d7b8ffa5e51d"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "diagonalblocks-neoforge-26.4.0-sources.jar",
+          "url": "diagonalblocks-neoforge-26.4.0-sources.jar",
+          "size": 76904,
+          "sha512": "8cbd5e64844ff8e8f56f6ef023622a3cd4d428138eef3ab8640eb5b891efa20d89ea3b50921c7dc97a65f7d9d07a22f622f23b3d4521d030b5acf3d778dd458a",
+          "sha256": "093f7bac7531a0d6672b7fadfc6eb92b426dba75aa5920deb520f24d46eedd19",
+          "sha1": "60a4389692befb89b83e490379003dab605df619",
+          "md5": "e175069684ecbf54499debbe47083bbc"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "diagonalblocks-neoforge-26.4.0-javadoc.jar",
+          "url": "diagonalblocks-neoforge-26.4.0-javadoc.jar",
+          "size": 4381957,
+          "sha512": "dfed50d1bc806f66c3b15c51f30ac53142d83d586bb60fe140e935c5d667e25b982535b91478dfccab389227cc2acdc2d5380e9bb0b08387627a2445b834ae5b",
+          "sha256": "1e038d5aa2fe4e9e36121fa5b82b11259624c59670f3dde811d5d8e647fc316a",
+          "sha1": "213709534294d84aa0fa2fe3abb4297195191339",
+          "md5": "1d408dda84b2db6d9c5ca8f88f40dba4"
+        }
+      ]
+    },
+    {
+      "name": "accessTransformersElements",
+      "attributes": {
+        "org.gradle.category": "accesstransformer"
+      },
+      "files": [
+        {
+          "name": "diagonalblocks-neoforge-26.4.0-accesstransformer.cfg",
+          "url": "diagonalblocks-neoforge-26.4.0-accesstransformer.cfg",
+          "size": 0,
+          "sha512": "cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+          "md5": "d41d8cd98f00b204e9800998ecf8427e"
+        }
+      ]
+    }
+  ]
+}
