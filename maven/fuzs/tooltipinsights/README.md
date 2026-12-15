@@ -15,6 +15,7 @@
 - [26.1.2](./tooltipinsights-common/26.1.2)
 - [26.2.4](./tooltipinsights-common/26.2.4)
 - [26.3.2](./tooltipinsights-common/26.3.2)
+- [26.4.0](./tooltipinsights-common/26.4.0)
 </details>
 
 <details>
@@ -45,6 +46,7 @@
 - [26.3.0](./tooltipinsights-common/26.3.0)
 - [26.3.1](./tooltipinsights-common/26.3.1)
 - [26.3.2](./tooltipinsights-common/26.3.2)
+- [26.4.0](./tooltipinsights-common/26.4.0)
 </details>
 
 ### [`tooltipinsights-fabric`](./tooltipinsights-fabric)
@@ -59,6 +61,7 @@
 - [26.1.2](./tooltipinsights-fabric/26.1.2)
 - [26.2.4](./tooltipinsights-fabric/26.2.4)
 - [26.3.2](./tooltipinsights-fabric/26.3.2)
+- [26.4.0](./tooltipinsights-fabric/26.4.0)
 </details>
 
 <details>
@@ -89,6 +92,7 @@
 - [26.3.0](./tooltipinsights-fabric/26.3.0)
 - [26.3.1](./tooltipinsights-fabric/26.3.1)
 - [26.3.2](./tooltipinsights-fabric/26.3.2)
+- [26.4.0](./tooltipinsights-fabric/26.4.0)
 </details>
 
 ### [`tooltipinsights-neoforge`](./tooltipinsights-neoforge)
@@ -103,6 +107,7 @@
 - [26.1.2](./tooltipinsights-neoforge/26.1.2)
 - [26.2.4](./tooltipinsights-neoforge/26.2.4)
 - [26.3.2](./tooltipinsights-neoforge/26.3.2)
+- [26.4.0](./tooltipinsights-neoforge/26.4.0)
 </details>
 
 <details>
@@ -133,6 +138,7 @@
 - [26.3.0](./tooltipinsights-neoforge/26.3.0)
 - [26.3.1](./tooltipinsights-neoforge/26.3.1)
 - [26.3.2](./tooltipinsights-neoforge/26.3.2)
+- [26.4.0](./tooltipinsights-neoforge/26.4.0)
 </details>
 
 </details>

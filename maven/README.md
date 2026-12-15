@@ -214,6 +214,7 @@
 - [26.1.0](./fuzs/diagonalblocks/diagonalblocks-common/26.1.0)
 - [26.2.0](./fuzs/diagonalblocks/diagonalblocks-common/26.2.0)
 - [26.3.0](./fuzs/diagonalblocks/diagonalblocks-common/26.3.0)
+- [26.4.0](./fuzs/diagonalblocks/diagonalblocks-common/26.4.0)
 </details>
 
 <details>
@@ -250,6 +251,7 @@
 - [26.1.0](./fuzs/diagonalblocks/diagonalblocks-common/26.1.0)
 - [26.2.0](./fuzs/diagonalblocks/diagonalblocks-common/26.2.0)
 - [26.3.0](./fuzs/diagonalblocks/diagonalblocks-common/26.3.0)
+- [26.4.0](./fuzs/diagonalblocks/diagonalblocks-common/26.4.0)
 </details>
 
 ### [`diagonalblocks-fabric`](./fuzs/diagonalblocks/diagonalblocks-fabric)
@@ -272,6 +274,7 @@
 - [26.1.0](./fuzs/diagonalblocks/diagonalblocks-fabric/26.1.0)
 - [26.2.0](./fuzs/diagonalblocks/diagonalblocks-fabric/26.2.0)
 - [26.3.0](./fuzs/diagonalblocks/diagonalblocks-fabric/26.3.0)
+- [26.4.0](./fuzs/diagonalblocks/diagonalblocks-fabric/26.4.0)
 </details>
 
 <details>
@@ -308,6 +311,7 @@
 - [26.1.0](./fuzs/diagonalblocks/diagonalblocks-fabric/26.1.0)
 - [26.2.0](./fuzs/diagonalblocks/diagonalblocks-fabric/26.2.0)
 - [26.3.0](./fuzs/diagonalblocks/diagonalblocks-fabric/26.3.0)
+- [26.4.0](./fuzs/diagonalblocks/diagonalblocks-fabric/26.4.0)
 </details>
 
 ### [`diagonalblocks-forge`](./fuzs/diagonalblocks/diagonalblocks-forge)
@@ -354,6 +358,7 @@
 - [26.1.0](./fuzs/diagonalblocks/diagonalblocks-neoforge/26.1.0)
 - [26.2.0](./fuzs/diagonalblocks/diagonalblocks-neoforge/26.2.0)
 - [26.3.0](./fuzs/diagonalblocks/diagonalblocks-neoforge/26.3.0)
+- [26.4.0](./fuzs/diagonalblocks/diagonalblocks-neoforge/26.4.0)
 </details>
 
 <details>
@@ -383,6 +388,7 @@
 - [26.1.0](./fuzs/diagonalblocks/diagonalblocks-neoforge/26.1.0)
 - [26.2.0](./fuzs/diagonalblocks/diagonalblocks-neoforge/26.2.0)
 - [26.3.0](./fuzs/diagonalblocks/diagonalblocks-neoforge/26.3.0)
+- [26.4.0](./fuzs/diagonalblocks/diagonalblocks-neoforge/26.4.0)
 </details>
 
 </details>
@@ -1302,6 +1308,7 @@
 - [26.1.0](./fuzs/hotbarslotcycling/hotbarslotcycling-common/26.1.0)
 - [26.2.1](./fuzs/hotbarslotcycling/hotbarslotcycling-common/26.2.1)
 - [26.3.0](./fuzs/hotbarslotcycling/hotbarslotcycling-common/26.3.0)
+- [26.4.0](./fuzs/hotbarslotcycling/hotbarslotcycling-common/26.4.0)
 </details>
 
 <details>
@@ -1326,6 +1333,7 @@
 - [26.2.0](./fuzs/hotbarslotcycling/hotbarslotcycling-common/26.2.0)
 - [26.2.1](./fuzs/hotbarslotcycling/hotbarslotcycling-common/26.2.1)
 - [26.3.0](./fuzs/hotbarslotcycling/hotbarslotcycling-common/26.3.0)
+- [26.4.0](./fuzs/hotbarslotcycling/hotbarslotcycling-common/26.4.0)
 </details>
 
 ### [`hotbarslotcycling-fabric`](./fuzs/hotbarslotcycling/hotbarslotcycling-fabric)
@@ -1347,6 +1355,7 @@
 - [26.1.0](./fuzs/hotbarslotcycling/hotbarslotcycling-fabric/26.1.0)
 - [26.2.1](./fuzs/hotbarslotcycling/hotbarslotcycling-fabric/26.2.1)
 - [26.3.0](./fuzs/hotbarslotcycling/hotbarslotcycling-fabric/26.3.0)
+- [26.4.0](./fuzs/hotbarslotcycling/hotbarslotcycling-fabric/26.4.0)
 </details>
 
 <details>
@@ -1371,6 +1380,7 @@
 - [26.2.0](./fuzs/hotbarslotcycling/hotbarslotcycling-fabric/26.2.0)
 - [26.2.1](./fuzs/hotbarslotcycling/hotbarslotcycling-fabric/26.2.1)
 - [26.3.0](./fuzs/hotbarslotcycling/hotbarslotcycling-fabric/26.3.0)
+- [26.4.0](./fuzs/hotbarslotcycling/hotbarslotcycling-fabric/26.4.0)
 </details>
 
 ### [`hotbarslotcycling-forge`](./fuzs/hotbarslotcycling/hotbarslotcycling-forge)
@@ -1407,6 +1417,7 @@
 - [26.1.0](./fuzs/hotbarslotcycling/hotbarslotcycling-neoforge/26.1.0)
 - [26.2.1](./fuzs/hotbarslotcycling/hotbarslotcycling-neoforge/26.2.1)
 - [26.3.0](./fuzs/hotbarslotcycling/hotbarslotcycling-neoforge/26.3.0)
+- [26.4.0](./fuzs/hotbarslotcycling/hotbarslotcycling-neoforge/26.4.0)
 </details>
 
 <details>
@@ -1431,6 +1442,7 @@
 - [26.2.0](./fuzs/hotbarslotcycling/hotbarslotcycling-neoforge/26.2.0)
 - [26.2.1](./fuzs/hotbarslotcycling/hotbarslotcycling-neoforge/26.2.1)
 - [26.3.0](./fuzs/hotbarslotcycling/hotbarslotcycling-neoforge/26.3.0)
+- [26.4.0](./fuzs/hotbarslotcycling/hotbarslotcycling-neoforge/26.4.0)
 </details>
 
 </details>
@@ -5781,6 +5793,7 @@
 - [26.1.0](./fuzs/statuemenus/statuemenus-common/26.1.0)
 - [26.2.0](./fuzs/statuemenus/statuemenus-common/26.2.0)
 - [26.3.0](./fuzs/statuemenus/statuemenus-common/26.3.0)
+- [26.4.0](./fuzs/statuemenus/statuemenus-common/26.4.0)
 </details>
 
 <details>
@@ -5815,6 +5828,7 @@
 - [26.1.0](./fuzs/statuemenus/statuemenus-common/26.1.0)
 - [26.2.0](./fuzs/statuemenus/statuemenus-common/26.2.0)
 - [26.3.0](./fuzs/statuemenus/statuemenus-common/26.3.0)
+- [26.4.0](./fuzs/statuemenus/statuemenus-common/26.4.0)
 </details>
 
 ### [`statuemenus-fabric`](./fuzs/statuemenus/statuemenus-fabric)
@@ -5836,6 +5850,7 @@
 - [26.1.0](./fuzs/statuemenus/statuemenus-fabric/26.1.0)
 - [26.2.0](./fuzs/statuemenus/statuemenus-fabric/26.2.0)
 - [26.3.0](./fuzs/statuemenus/statuemenus-fabric/26.3.0)
+- [26.4.0](./fuzs/statuemenus/statuemenus-fabric/26.4.0)
 </details>
 
 <details>
@@ -5870,6 +5885,7 @@
 - [26.1.0](./fuzs/statuemenus/statuemenus-fabric/26.1.0)
 - [26.2.0](./fuzs/statuemenus/statuemenus-fabric/26.2.0)
 - [26.3.0](./fuzs/statuemenus/statuemenus-fabric/26.3.0)
+- [26.4.0](./fuzs/statuemenus/statuemenus-fabric/26.4.0)
 </details>
 
 ### [`statuemenus-forge`](./fuzs/statuemenus/statuemenus-forge)
@@ -5906,6 +5922,7 @@
 - [26.1.0](./fuzs/statuemenus/statuemenus-neoforge/26.1.0)
 - [26.2.0](./fuzs/statuemenus/statuemenus-neoforge/26.2.0)
 - [26.3.0](./fuzs/statuemenus/statuemenus-neoforge/26.3.0)
+- [26.4.0](./fuzs/statuemenus/statuemenus-neoforge/26.4.0)
 </details>
 
 <details>
@@ -5940,6 +5957,7 @@
 - [26.1.0](./fuzs/statuemenus/statuemenus-neoforge/26.1.0)
 - [26.2.0](./fuzs/statuemenus/statuemenus-neoforge/26.2.0)
 - [26.3.0](./fuzs/statuemenus/statuemenus-neoforge/26.3.0)
+- [26.4.0](./fuzs/statuemenus/statuemenus-neoforge/26.4.0)
 </details>
 
 </details>
@@ -6121,6 +6139,7 @@
 - [26.1.2](./fuzs/tooltipinsights/tooltipinsights-common/26.1.2)
 - [26.2.4](./fuzs/tooltipinsights/tooltipinsights-common/26.2.4)
 - [26.3.2](./fuzs/tooltipinsights/tooltipinsights-common/26.3.2)
+- [26.4.0](./fuzs/tooltipinsights/tooltipinsights-common/26.4.0)
 </details>
 
 <details>
@@ -6151,6 +6170,7 @@
 - [26.3.0](./fuzs/tooltipinsights/tooltipinsights-common/26.3.0)
 - [26.3.1](./fuzs/tooltipinsights/tooltipinsights-common/26.3.1)
 - [26.3.2](./fuzs/tooltipinsights/tooltipinsights-common/26.3.2)
+- [26.4.0](./fuzs/tooltipinsights/tooltipinsights-common/26.4.0)
 </details>
 
 ### [`tooltipinsights-fabric`](./fuzs/tooltipinsights/tooltipinsights-fabric)
@@ -6165,6 +6185,7 @@
 - [26.1.2](./fuzs/tooltipinsights/tooltipinsights-fabric/26.1.2)
 - [26.2.4](./fuzs/tooltipinsights/tooltipinsights-fabric/26.2.4)
 - [26.3.2](./fuzs/tooltipinsights/tooltipinsights-fabric/26.3.2)
+- [26.4.0](./fuzs/tooltipinsights/tooltipinsights-fabric/26.4.0)
 </details>
 
 <details>
@@ -6195,6 +6216,7 @@
 - [26.3.0](./fuzs/tooltipinsights/tooltipinsights-fabric/26.3.0)
 - [26.3.1](./fuzs/tooltipinsights/tooltipinsights-fabric/26.3.1)
 - [26.3.2](./fuzs/tooltipinsights/tooltipinsights-fabric/26.3.2)
+- [26.4.0](./fuzs/tooltipinsights/tooltipinsights-fabric/26.4.0)
 </details>
 
 ### [`tooltipinsights-neoforge`](./fuzs/tooltipinsights/tooltipinsights-neoforge)
@@ -6209,6 +6231,7 @@
 - [26.1.2](./fuzs/tooltipinsights/tooltipinsights-neoforge/26.1.2)
 - [26.2.4](./fuzs/tooltipinsights/tooltipinsights-neoforge/26.2.4)
 - [26.3.2](./fuzs/tooltipinsights/tooltipinsights-neoforge/26.3.2)
+- [26.4.0](./fuzs/tooltipinsights/tooltipinsights-neoforge/26.4.0)
 </details>
 
 <details>
@@ -6239,6 +6262,7 @@
 - [26.3.0](./fuzs/tooltipinsights/tooltipinsights-neoforge/26.3.0)
 - [26.3.1](./fuzs/tooltipinsights/tooltipinsights-neoforge/26.3.1)
 - [26.3.2](./fuzs/tooltipinsights/tooltipinsights-neoforge/26.3.2)
+- [26.4.0](./fuzs/tooltipinsights/tooltipinsights-neoforge/26.4.0)
 </details>
 
 </details>
