@@ -1,0 +1,135 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "fuzs.statuemenus",
+    "module": "statuemenus-neoforge",
+    "version": "26.4.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "fuzs.puzzleslib",
+          "module": "puzzleslib-neoforge",
+          "version": {
+            "requires": "26.4.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "statuemenus-neoforge-26.4.0.jar",
+          "url": "statuemenus-neoforge-26.4.0.jar",
+          "size": 278303,
+          "sha512": "508229f41d9f1dbc89a68a378d77fa64a9c6c738ec317b62f576f14b0a5d44ac0abbe7ce8c7d9613b3aa938269aee46b26b94b00e0b1409f37b1a5270bae08b7",
+          "sha256": "052cbfe35504f9d339e72dafc75cc61bcad35262b4ca4249d5ca1a93b91411d8",
+          "sha1": "40c6c5728be9bc895710122ea8806617fe69eafc",
+          "md5": "3ae78c232f665b39dc48c7bd7514ccae"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "fuzs.puzzleslib",
+          "module": "puzzleslib-neoforge",
+          "version": {
+            "requires": "26.4.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "statuemenus-neoforge-26.4.0.jar",
+          "url": "statuemenus-neoforge-26.4.0.jar",
+          "size": 278303,
+          "sha512": "508229f41d9f1dbc89a68a378d77fa64a9c6c738ec317b62f576f14b0a5d44ac0abbe7ce8c7d9613b3aa938269aee46b26b94b00e0b1409f37b1a5270bae08b7",
+          "sha256": "052cbfe35504f9d339e72dafc75cc61bcad35262b4ca4249d5ca1a93b91411d8",
+          "sha1": "40c6c5728be9bc895710122ea8806617fe69eafc",
+          "md5": "3ae78c232f665b39dc48c7bd7514ccae"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "statuemenus-neoforge-26.4.0-sources.jar",
+          "url": "statuemenus-neoforge-26.4.0-sources.jar",
+          "size": 173341,
+          "sha512": "0f2c2e60d724e1900dc8552902ce5e3eec5533a39163df41f555a6c725141bf906fe273ee19922200dc070dcbe8108e3b46afa8a60d9ff3fd8c2837e7475956e",
+          "sha256": "7ca547d13ef301abd2dcd28c1894eb3e1e5c3d8c5f4e67dfe2c5c4f1f2d9c6da",
+          "sha1": "8a7002581e2c414b67cdf47c5174be23dc379ff8",
+          "md5": "f9c16a04011dbc5f390d7c911ea0cf72"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "statuemenus-neoforge-26.4.0-javadoc.jar",
+          "url": "statuemenus-neoforge-26.4.0-javadoc.jar",
+          "size": 4504087,
+          "sha512": "1e1a13b6669f5d11848d9d4a7786bb0d3cbed7390852b04cb7dcaa4ff31b5903e422fb6ff3f959ab1593d1d4a6f6384b264d31f510cfaaf68573bc4b8172b255",
+          "sha256": "442aaf191cbef2a09a011c26858b3c264543df0ee91d38a67e04532e58209ede",
+          "sha1": "a53e1e2848e82d67fbc8d4216ce2c33c07526a6a",
+          "md5": "49a7e0fd30e99b7a8d06d5f7370fc3df"
+        }
+      ]
+    },
+    {
+      "name": "accessTransformersElements",
+      "attributes": {
+        "org.gradle.category": "accesstransformer"
+      },
+      "files": [
+        {
+          "name": "statuemenus-neoforge-26.4.0-accesstransformer.cfg",
+          "url": "statuemenus-neoforge-26.4.0-accesstransformer.cfg",
+          "size": 227,
+          "sha512": "c478b448040426940109c8bac5b8907d7a2e75de45c69d345dde7ef81c7afcdf7178807c929c62e8ee5d76be94efc54e6fc8383d7ae6f1891d011e96c637e783",
+          "sha256": "daa457cd57285964e3849efdd457f92c220862cf20cdfcd56c0c00c500524c9f",
+          "sha1": "4991b8b91e62b74cb45177a1e71b2af5ab55f5ac",
+          "md5": "7aa3eee2dce538c15bddde244dc57722"
+        }
+      ]
+    }
+  ]
+}
