@@ -1,0 +1,126 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "fuzs.tooltipinsights",
+    "module": "tooltipinsights-common",
+    "version": "26.4.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "fuzs.puzzleslib",
+          "module": "puzzleslib-common",
+          "version": {
+            "requires": "26.4.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tooltipinsights-common-26.4.0.jar",
+          "url": "tooltipinsights-common-26.4.0.jar",
+          "size": 80514,
+          "sha512": "aee1076cd0d978e9560482216346258878b744f4975a45e50d48717fc74c6ff2e23b04bc319dcf5f950a620c3038c54201c5700b35a2ae14e6c1761c97487705",
+          "sha256": "fe0d4bec04e6da638238b7e7a201b362695ae042e5b5f08f8bd8bf99a55e501c",
+          "sha1": "f92807f260987d872a1cba2fbe773aeca869a0a2",
+          "md5": "95134c813a2e2ab18a8c08e3fa4f86a7"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "tooltipinsights-common-26.4.0.jar",
+          "url": "tooltipinsights-common-26.4.0.jar",
+          "size": 80514,
+          "sha512": "aee1076cd0d978e9560482216346258878b744f4975a45e50d48717fc74c6ff2e23b04bc319dcf5f950a620c3038c54201c5700b35a2ae14e6c1761c97487705",
+          "sha256": "fe0d4bec04e6da638238b7e7a201b362695ae042e5b5f08f8bd8bf99a55e501c",
+          "sha1": "f92807f260987d872a1cba2fbe773aeca869a0a2",
+          "md5": "95134c813a2e2ab18a8c08e3fa4f86a7"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "tooltipinsights-common-26.4.0-sources.jar",
+          "url": "tooltipinsights-common-26.4.0-sources.jar",
+          "size": 46974,
+          "sha512": "bec007b3599eee282c7a326be1eac507dfb95916064907ea07555fb70de513a9706c01ff71302fbc8a35c42eeffadbbbe5a11434f522b9a53e9bb1eb51821e50",
+          "sha256": "bdf9136659865169d5f322750c972f3ed75fae264292177c241be1b66a5ebf4d",
+          "sha1": "82de4331d1656876c402241435d260d555d0c58e",
+          "md5": "c0562b56d6213dcae52f07dc0aa9ad15"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "tooltipinsights-common-26.4.0-javadoc.jar",
+          "url": "tooltipinsights-common-26.4.0-javadoc.jar",
+          "size": 4254692,
+          "sha512": "3fcd6f340183a9d65403601ecb4e3b4913fbd49f8e64812b311f6dc6e8d493afe9057a620348d328009d7aaa45bd91209af70020111f725c16c872e3a7a598f7",
+          "sha256": "010f76b1cd8d772022e1ed755fe3000acc87dcc48ac04f1b6a6e24beda838966",
+          "sha1": "fe585784722ef284ca81ded7bd2ab0e85ec9202f",
+          "md5": "8a278880c0a55629fe9ca83ed0477ff0"
+        }
+      ]
+    },
+    {
+      "name": "accessTransformersElements",
+      "attributes": {
+        "org.gradle.category": "accesstransformer"
+      },
+      "files": [
+        {
+          "name": "tooltipinsights-common-26.4.0-accesstransformer.cfg",
+          "url": "tooltipinsights-common-26.4.0-accesstransformer.cfg",
+          "size": 0,
+          "sha512": "cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+          "md5": "d41d8cd98f00b204e9800998ecf8427e"
+        }
+      ]
+    }
+  ]
+}

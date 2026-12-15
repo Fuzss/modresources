@@ -1,0 +1,139 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "fuzs.tooltipinsights",
+    "module": "tooltipinsights-fabric",
+    "version": "26.4.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.169.4+26.4"
+          }
+        },
+        {
+          "group": "fuzs.puzzleslib",
+          "module": "puzzleslib-fabric",
+          "version": {
+            "requires": "26.4.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tooltipinsights-fabric-26.4.0.jar",
+          "url": "tooltipinsights-fabric-26.4.0.jar",
+          "size": 85447,
+          "sha512": "442b1b85d3f098c993e787515cb8fef244ad28ed51f476138046f71cb87c56d5b5f38541170fdb597375b443abdc12a8a70ae4d00da79a925af8bbe4746faf7d",
+          "sha256": "56ed15c86907b2c2a44b665aafeee7a7a9b39f821cbe0c61cb79fc70fa9b315e",
+          "sha1": "9a11a8e58ffe892eb63850b066209600f89b1ad8",
+          "md5": "af7cfbe56204796591a031b9f87478df"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.20.1"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.169.4+26.4"
+          }
+        },
+        {
+          "group": "fuzs.puzzleslib",
+          "module": "puzzleslib-fabric",
+          "version": {
+            "requires": "26.4.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tooltipinsights-fabric-26.4.0.jar",
+          "url": "tooltipinsights-fabric-26.4.0.jar",
+          "size": 85447,
+          "sha512": "442b1b85d3f098c993e787515cb8fef244ad28ed51f476138046f71cb87c56d5b5f38541170fdb597375b443abdc12a8a70ae4d00da79a925af8bbe4746faf7d",
+          "sha256": "56ed15c86907b2c2a44b665aafeee7a7a9b39f821cbe0c61cb79fc70fa9b315e",
+          "sha1": "9a11a8e58ffe892eb63850b066209600f89b1ad8",
+          "md5": "af7cfbe56204796591a031b9f87478df"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "tooltipinsights-fabric-26.4.0-sources.jar",
+          "url": "tooltipinsights-fabric-26.4.0-sources.jar",
+          "size": 48365,
+          "sha512": "6e5d96d4410c9520dfe63c92c2055dc39b8e1bbae5041d3d5fa523e464052b200bfa4b7cab091ff32eb6d59cbfbfe23742aa0e778302051a0bb1767fd3f6c013",
+          "sha256": "9e4bc55c268dd63c05351769894ef463803322b8426fc98e8b9c87cd1a914838",
+          "sha1": "2e9656f3b615d58b0c55e5c3937e79c6094d19a0",
+          "md5": "0117848b184a1c600598b9e154bbed67"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "tooltipinsights-fabric-26.4.0-javadoc.jar",
+          "url": "tooltipinsights-fabric-26.4.0-javadoc.jar",
+          "size": 4267641,
+          "sha512": "f0e6cdef63e01edfca48ac31fc9391cab55c459d665c16b1125c926ff29fc6d3529b354cc1d9e1bfbd7f9d609df8a7fde77fb5aa9801583efd231fd449038929",
+          "sha256": "0220fd38f138f79132cfce7d04ce4d40d2512392d4ad22a0acf3fed77c375dcc",
+          "sha1": "29f2fa73ac50d76d1b071cfdea701bfa25b08562",
+          "md5": "cb8306f1c02011933605dd042823efcf"
+        }
+      ]
+    }
+  ]
+}
