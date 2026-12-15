@@ -1,0 +1,139 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "fuzs.hotbarslotcycling",
+    "module": "hotbarslotcycling-fabric",
+    "version": "26.4.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.169.4+26.4"
+          }
+        },
+        {
+          "group": "fuzs.puzzleslib",
+          "module": "puzzleslib-fabric",
+          "version": {
+            "requires": "26.4.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "hotbarslotcycling-fabric-26.4.0.jar",
+          "url": "hotbarslotcycling-fabric-26.4.0.jar",
+          "size": 50052,
+          "sha512": "4cc221f9383baff51ae038f45720264bd8c516f54fbeae71fdcc7d58c76dbc9d076a8b6a0dbe1a54aaf0b3e3b856504a909ed8b8e86bb67065f18895a02fe5de",
+          "sha256": "70156511e1028a65323ba880e1dc9f4692545a1216f988ba7590a71f3ccd06d2",
+          "sha1": "7b0658c9122630636889c3a8796656ff3e62251b",
+          "md5": "4b5f3685986ddc5a11c18a1fbaf5e787"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.20.1"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.169.4+26.4"
+          }
+        },
+        {
+          "group": "fuzs.puzzleslib",
+          "module": "puzzleslib-fabric",
+          "version": {
+            "requires": "26.4.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "hotbarslotcycling-fabric-26.4.0.jar",
+          "url": "hotbarslotcycling-fabric-26.4.0.jar",
+          "size": 50052,
+          "sha512": "4cc221f9383baff51ae038f45720264bd8c516f54fbeae71fdcc7d58c76dbc9d076a8b6a0dbe1a54aaf0b3e3b856504a909ed8b8e86bb67065f18895a02fe5de",
+          "sha256": "70156511e1028a65323ba880e1dc9f4692545a1216f988ba7590a71f3ccd06d2",
+          "sha1": "7b0658c9122630636889c3a8796656ff3e62251b",
+          "md5": "4b5f3685986ddc5a11c18a1fbaf5e787"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "hotbarslotcycling-fabric-26.4.0-sources.jar",
+          "url": "hotbarslotcycling-fabric-26.4.0-sources.jar",
+          "size": 35938,
+          "sha512": "fe1d00df629f3bdb7473ced85158b4b3d647126ca5dd2ca0e71d719afe70d29e19342bbaf66dec6c82c1b61cf35ab2e1b96739b44706e9b0204623bf68ac51bd",
+          "sha256": "d2ca81e006d6a67ebde838e3a6e1dbb661028e5fe2c159185003b2dcddd48976",
+          "sha1": "d8c11ed4ee9a83b4fcd51c4857e2349817206a7f",
+          "md5": "e721084c91963cd596a800a30b3af465"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "hotbarslotcycling-fabric-26.4.0-javadoc.jar",
+          "url": "hotbarslotcycling-fabric-26.4.0-javadoc.jar",
+          "size": 4238434,
+          "sha512": "597b48975755b3c037dcd318cb1cddfc9e0f523237ed50667e999d5455c99c292ca35c9baf7f4f3283a47907c96dcf9c4c9c8dda9a591f26385089e6747016ad",
+          "sha256": "f543b2d2ccf96712986ec1adc2f978a57d61a808e623de1a28a47f0c04433442",
+          "sha1": "0b06e20ef51a5a04352fda4f32a5a595cafabd3d",
+          "md5": "005d6fb85f641e8db363d0cecb5e6c47"
+        }
+      ]
+    }
+  ]
+}
