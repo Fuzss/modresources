@@ -1,0 +1,126 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "fuzs.puzzleslib",
+    "module": "puzzleslib-common",
+    "version": "26.4.4",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "fuzs.forgeconfigapiport",
+          "module": "forgeconfigapiport-common-neoforgeapi",
+          "version": {
+            "requires": "26.4.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "puzzleslib-common-26.4.4.jar",
+          "url": "puzzleslib-common-26.4.4.jar",
+          "size": 750262,
+          "sha512": "7e537ba7fe1d83595c4dec687619c41f48552cef86b4f75e86ffe51c904d1bbd23c1191a327eea66bd85fe6833713aa2f36657081a0f6dc601a45732ae1847f1",
+          "sha256": "838792726c6976f95d609adce5161c34f9eb8f60ada9c24e99cee3ded6486ac1",
+          "sha1": "a84f231f0c20e1fba46927383f1e069ec325f74a",
+          "md5": "61fd6460b3ae57f71c8122c7e9776a8e"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "puzzleslib-common-26.4.4.jar",
+          "url": "puzzleslib-common-26.4.4.jar",
+          "size": 750262,
+          "sha512": "7e537ba7fe1d83595c4dec687619c41f48552cef86b4f75e86ffe51c904d1bbd23c1191a327eea66bd85fe6833713aa2f36657081a0f6dc601a45732ae1847f1",
+          "sha256": "838792726c6976f95d609adce5161c34f9eb8f60ada9c24e99cee3ded6486ac1",
+          "sha1": "a84f231f0c20e1fba46927383f1e069ec325f74a",
+          "md5": "61fd6460b3ae57f71c8122c7e9776a8e"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "puzzleslib-common-26.4.4-sources.jar",
+          "url": "puzzleslib-common-26.4.4-sources.jar",
+          "size": 427481,
+          "sha512": "61a9b226c2872bbca6f30f89c81aac23c8964ec82c7137169b9b79648a48bb58ab240f1c63f33a483d4d2db279b14f2b8ec2b658aebe79e6bca06ce68237c7e0",
+          "sha256": "0d5a3255a26985af7420043f2571cae49adcc79b5bf85cbb0562e54da7a4c48e",
+          "sha1": "90f9902524a48f21f110eaaf6ad3b1de8a72467e",
+          "md5": "0c76880edb710a8d9b4b148c0461cb6f"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "puzzleslib-common-26.4.4-javadoc.jar",
+          "url": "puzzleslib-common-26.4.4-javadoc.jar",
+          "size": 6310777,
+          "sha512": "32571e7e1265aca4e09615940b7608344d6a58e42de765bd81f268c8fa5ec51b65df6fbfa504b77ff36a80a7bae7697a26873ea415472cb640d4406bc5710e67",
+          "sha256": "8cce027ea585d233b6085b1651324d82dd6ffbbcf6d24df1c2a3d4653d564847",
+          "sha1": "9adb8413e91aca159fb3a88788c6e6df7fc62b05",
+          "md5": "b897f29d48ea330e63f0a91e67c2b234"
+        }
+      ]
+    },
+    {
+      "name": "accessTransformersElements",
+      "attributes": {
+        "org.gradle.category": "accesstransformer"
+      },
+      "files": [
+        {
+          "name": "puzzleslib-common-26.4.4-accesstransformer.cfg",
+          "url": "puzzleslib-common-26.4.4-accesstransformer.cfg",
+          "size": 107756,
+          "sha512": "9fe5f7f1e669db10cae3fca8828b986022a23160e2e64fc656bc05844a45cf3a14741fb69fe74d5a3238e6b8f8776bda76b60cb8ac1290f8d840a9dd300c1463",
+          "sha256": "a105124b47dc8c9577e719d89d33f8d624d05f1fec4642ac335546569031246e",
+          "sha1": "3af22938b334cdc60e1c8df79f7ddfb0c6ff8196",
+          "md5": "e6b6f3ae7dd3889a3cf61b28a38456b6"
+        }
+      ]
+    }
+  ]
+}
