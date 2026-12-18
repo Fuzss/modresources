@@ -3577,7 +3577,7 @@
 - [26.1.16](./fuzs/puzzleslib/puzzleslib-common/26.1.16)
 - [26.2.5](./fuzs/puzzleslib/puzzleslib-common/26.2.5)
 - [26.3.19](./fuzs/puzzleslib/puzzleslib-common/26.3.19)
-- [26.4.3](./fuzs/puzzleslib/puzzleslib-common/26.4.3)
+- [26.4.4](./fuzs/puzzleslib/puzzleslib-common/26.4.4)
 </details>
 
 <details>
@@ -4121,6 +4121,7 @@
 - [26.4.1](./fuzs/puzzleslib/puzzleslib-common/26.4.1)
 - [26.4.2](./fuzs/puzzleslib/puzzleslib-common/26.4.2)
 - [26.4.3](./fuzs/puzzleslib/puzzleslib-common/26.4.3)
+- [26.4.4](./fuzs/puzzleslib/puzzleslib-common/26.4.4)
 </details>
 
 ### [`puzzleslib-fabric`](./fuzs/puzzleslib/puzzleslib-fabric)
@@ -4154,7 +4155,7 @@
 - [26.1.16](./fuzs/puzzleslib/puzzleslib-fabric/26.1.16)
 - [26.2.5](./fuzs/puzzleslib/puzzleslib-fabric/26.2.5)
 - [26.3.19](./fuzs/puzzleslib/puzzleslib-fabric/26.3.19)
-- [26.4.3](./fuzs/puzzleslib/puzzleslib-fabric/26.4.3)
+- [26.4.4](./fuzs/puzzleslib/puzzleslib-fabric/26.4.4)
 </details>
 
 <details>
@@ -4698,6 +4699,7 @@
 - [26.4.1](./fuzs/puzzleslib/puzzleslib-fabric/26.4.1)
 - [26.4.2](./fuzs/puzzleslib/puzzleslib-fabric/26.4.2)
 - [26.4.3](./fuzs/puzzleslib/puzzleslib-fabric/26.4.3)
+- [26.4.4](./fuzs/puzzleslib/puzzleslib-fabric/26.4.4)
 </details>
 
 ### [`puzzleslib-forge`](./fuzs/puzzleslib/puzzleslib-forge)
@@ -5032,7 +5034,7 @@
 - [26.1.16](./fuzs/puzzleslib/puzzleslib-neoforge/26.1.16)
 - [26.2.5](./fuzs/puzzleslib/puzzleslib-neoforge/26.2.5)
 - [26.3.19](./fuzs/puzzleslib/puzzleslib-neoforge/26.3.19)
-- [26.4.3](./fuzs/puzzleslib/puzzleslib-neoforge/26.4.3)
+- [26.4.4](./fuzs/puzzleslib/puzzleslib-neoforge/26.4.4)
 </details>
 
 <details>
@@ -5340,6 +5342,7 @@
 - [26.4.1](./fuzs/puzzleslib/puzzleslib-neoforge/26.4.1)
 - [26.4.2](./fuzs/puzzleslib/puzzleslib-neoforge/26.4.2)
 - [26.4.3](./fuzs/puzzleslib/puzzleslib-neoforge/26.4.3)
+- [26.4.4](./fuzs/puzzleslib/puzzleslib-neoforge/26.4.4)
 </details>
 
 </details>
