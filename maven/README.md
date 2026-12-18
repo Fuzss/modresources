@@ -5374,7 +5374,7 @@
 - [26.1-v18](./fuzs/sharedcatalogs/sharedcatalogs/26.1-v18)
 - [26.2-v9](./fuzs/sharedcatalogs/sharedcatalogs/26.2-v9)
 - [26.3-v23](./fuzs/sharedcatalogs/sharedcatalogs/26.3-v23)
-- [26.4-v9](./fuzs/sharedcatalogs/sharedcatalogs/26.4-v9)
+- [26.4-v10](./fuzs/sharedcatalogs/sharedcatalogs/26.4-v10)
 </details>
 
 <details>
@@ -5771,6 +5771,7 @@
 - [26.4-v7](./fuzs/sharedcatalogs/sharedcatalogs/26.4-v7)
 - [26.4-v8](./fuzs/sharedcatalogs/sharedcatalogs/26.4-v8)
 - [26.4-v9](./fuzs/sharedcatalogs/sharedcatalogs/26.4-v9)
+- [26.4-v10](./fuzs/sharedcatalogs/sharedcatalogs/26.4-v10)
 </details>
 
 </details>
