@@ -3,26 +3,26 @@
   <groupId>fuzs.sharedcatalogs</groupId>
   <artifactId>sharedcatalogs</artifactId>
   <versioning>
-    <lastUpdated>20261218124146</lastUpdated>
+    <lastUpdated>20261218162144</lastUpdated>
     <snapshot>
-      <timestamp>20261218.124146</timestamp>
-      <buildNumber>8</buildNumber>
+      <timestamp>20261218.162144</timestamp>
+      <buildNumber>9</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
-        <extension>pom</extension>
-        <value>26.4-20261218.124146-8</value>
-        <updated>20261218124146</updated>
-      </snapshotVersion>
-      <snapshotVersion>
         <extension>toml</extension>
-        <value>26.4-20261218.124146-8</value>
-        <updated>20261218124146</updated>
+        <value>26.4-20261218.162144-9</value>
+        <updated>20261218162144</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>module</extension>
-        <value>26.4-20261218.124146-8</value>
-        <updated>20261218124146</updated>
+        <value>26.4-20261218.162144-9</value>
+        <updated>20261218162144</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>pom</extension>
+        <value>26.4-20261218.162144-9</value>
+        <updated>20261218162144</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>
