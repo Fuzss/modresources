@@ -1,0 +1,139 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "fuzs.puzzleslib",
+    "module": "puzzleslib-fabric",
+    "version": "26.4.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.169.4+26.4"
+          }
+        },
+        {
+          "group": "fuzs.forgeconfigapiport",
+          "module": "forgeconfigapiport-fabric",
+          "version": {
+            "requires": "26.4.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "puzzleslib-fabric-26.4.3.jar",
+          "url": "puzzleslib-fabric-26.4.3.jar",
+          "size": 1080317,
+          "sha512": "8a67d25351e5b267b50a3cf0eb240a632f35bd2347c727a36d39cbd25fdf75e6737527ce56802478264762478f09c7c83cfaa2232ac60cfb9f04d206c76a39b2",
+          "sha256": "baf0040547e39ee1626cadc6fbde56508534cf5019b64d3f0178e275d267b80d",
+          "sha1": "fd71f6354c7adb0b3160ceea1c98d6a09fa4e7bd",
+          "md5": "893cc6671ca891560edd11c6e2554d10"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.20.1"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.169.4+26.4"
+          }
+        },
+        {
+          "group": "fuzs.forgeconfigapiport",
+          "module": "forgeconfigapiport-fabric",
+          "version": {
+            "requires": "26.4.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "puzzleslib-fabric-26.4.3.jar",
+          "url": "puzzleslib-fabric-26.4.3.jar",
+          "size": 1080317,
+          "sha512": "8a67d25351e5b267b50a3cf0eb240a632f35bd2347c727a36d39cbd25fdf75e6737527ce56802478264762478f09c7c83cfaa2232ac60cfb9f04d206c76a39b2",
+          "sha256": "baf0040547e39ee1626cadc6fbde56508534cf5019b64d3f0178e275d267b80d",
+          "sha1": "fd71f6354c7adb0b3160ceea1c98d6a09fa4e7bd",
+          "md5": "893cc6671ca891560edd11c6e2554d10"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "puzzleslib-fabric-26.4.3-sources.jar",
+          "url": "puzzleslib-fabric-26.4.3-sources.jar",
+          "size": 580035,
+          "sha512": "0c06f94d0e98e5c755d96cb6a518b509210a63cadfc3f23954bcdea2cd30316ef944768eb76e01f1ef6651969770c4cd912f88796fcb92d1e2b4d1c98cfdc42e",
+          "sha256": "9ac864db592e6349bbbaa39ced403b9d7539e6d14bad5ce79a19028c0449340f",
+          "sha1": "a658051239ba0bd5cafe6723286a1b8dfddc3a65",
+          "md5": "7e1ad4b0b2de9e7665e136ed65ef46df"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "puzzleslib-fabric-26.4.3-javadoc.jar",
+          "url": "puzzleslib-fabric-26.4.3-javadoc.jar",
+          "size": 6785215,
+          "sha512": "882e3d0476ee3799ba0e9458035bad51dfac7154a6fc45e70e92c392fdb21d41b989141f3c91266683832f30e20d0c4de2a23898028492707d265547631bdff0",
+          "sha256": "1d3f18bb2b7938b534ee9a38051ce30813f020ea80c9d586d640cb75c44a9fb2",
+          "sha1": "b4217da0e094e6a18c84f56dbee62727cca07e8c",
+          "md5": "b442ff72483e4b5a9ca08d984ad07b7f"
+        }
+      ]
+    }
+  ]
+}
