@@ -34,7 +34,7 @@
 - [26.1.16](./puzzleslib-common/26.1.16)
 - [26.2.5](./puzzleslib-common/26.2.5)
 - [26.3.19](./puzzleslib-common/26.3.19)
-- [26.4.5](./puzzleslib-common/26.4.5)
+- [26.4.6](./puzzleslib-common/26.4.6)
 </details>
 
 <details>
@@ -580,6 +580,7 @@
 - [26.4.3](./puzzleslib-common/26.4.3)
 - [26.4.4](./puzzleslib-common/26.4.4)
 - [26.4.5](./puzzleslib-common/26.4.5)
+- [26.4.6](./puzzleslib-common/26.4.6)
 </details>
 
 ### [`puzzleslib-fabric`](./puzzleslib-fabric)
@@ -613,7 +614,7 @@
 - [26.1.16](./puzzleslib-fabric/26.1.16)
 - [26.2.5](./puzzleslib-fabric/26.2.5)
 - [26.3.19](./puzzleslib-fabric/26.3.19)
-- [26.4.5](./puzzleslib-fabric/26.4.5)
+- [26.4.6](./puzzleslib-fabric/26.4.6)
 </details>
 
 <details>
@@ -1159,6 +1160,7 @@
 - [26.4.3](./puzzleslib-fabric/26.4.3)
 - [26.4.4](./puzzleslib-fabric/26.4.4)
 - [26.4.5](./puzzleslib-fabric/26.4.5)
+- [26.4.6](./puzzleslib-fabric/26.4.6)
 </details>
 
 ### [`puzzleslib-forge`](./puzzleslib-forge)
@@ -1493,7 +1495,7 @@
 - [26.1.16](./puzzleslib-neoforge/26.1.16)
 - [26.2.5](./puzzleslib-neoforge/26.2.5)
 - [26.3.19](./puzzleslib-neoforge/26.3.19)
-- [26.4.5](./puzzleslib-neoforge/26.4.5)
+- [26.4.6](./puzzleslib-neoforge/26.4.6)
 </details>
 
 <details>
@@ -1803,6 +1805,7 @@
 - [26.4.3](./puzzleslib-neoforge/26.4.3)
 - [26.4.4](./puzzleslib-neoforge/26.4.4)
 - [26.4.5](./puzzleslib-neoforge/26.4.5)
+- [26.4.6](./puzzleslib-neoforge/26.4.6)
 </details>
 
 </details>

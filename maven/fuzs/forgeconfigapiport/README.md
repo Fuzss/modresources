@@ -31,7 +31,7 @@
 - [26.1.5](./forgeconfigapiport-common/26.1.5)
 - [26.2.1](./forgeconfigapiport-common/26.2.1)
 - [26.3.1](./forgeconfigapiport-common/26.3.1)
-- [26.4.3](./forgeconfigapiport-common/26.4.3)
+- [26.4.4](./forgeconfigapiport-common/26.4.4)
 </details>
 
 <details>
@@ -129,6 +129,7 @@
 - [26.4.1](./forgeconfigapiport-common/26.4.1)
 - [26.4.2](./forgeconfigapiport-common/26.4.2)
 - [26.4.3](./forgeconfigapiport-common/26.4.3)
+- [26.4.4](./forgeconfigapiport-common/26.4.4)
 </details>
 
 ### [`forgeconfigapiport-common-forgeapi`](./forgeconfigapiport-common-forgeapi)
@@ -153,7 +154,7 @@
 - [26.1.5](./forgeconfigapiport-common-forgeapi/26.1.5)
 - [26.2.1](./forgeconfigapiport-common-forgeapi/26.2.1)
 - [26.3.1](./forgeconfigapiport-common-forgeapi/26.3.1)
-- [26.4.3](./forgeconfigapiport-common-forgeapi/26.4.3)
+- [26.4.4](./forgeconfigapiport-common-forgeapi/26.4.4)
 </details>
 
 <details>
@@ -232,6 +233,7 @@
 - [26.4.1](./forgeconfigapiport-common-forgeapi/26.4.1)
 - [26.4.2](./forgeconfigapiport-common-forgeapi/26.4.2)
 - [26.4.3](./forgeconfigapiport-common-forgeapi/26.4.3)
+- [26.4.4](./forgeconfigapiport-common-forgeapi/26.4.4)
 </details>
 
 ### [`forgeconfigapiport-common-neoforgeapi`](./forgeconfigapiport-common-neoforgeapi)
@@ -256,7 +258,7 @@
 - [26.1.5](./forgeconfigapiport-common-neoforgeapi/26.1.5)
 - [26.2.1](./forgeconfigapiport-common-neoforgeapi/26.2.1)
 - [26.3.1](./forgeconfigapiport-common-neoforgeapi/26.3.1)
-- [26.4.3](./forgeconfigapiport-common-neoforgeapi/26.4.3)
+- [26.4.4](./forgeconfigapiport-common-neoforgeapi/26.4.4)
 </details>
 
 <details>
@@ -335,6 +337,7 @@
 - [26.4.1](./forgeconfigapiport-common-neoforgeapi/26.4.1)
 - [26.4.2](./forgeconfigapiport-common-neoforgeapi/26.4.2)
 - [26.4.3](./forgeconfigapiport-common-neoforgeapi/26.4.3)
+- [26.4.4](./forgeconfigapiport-common-neoforgeapi/26.4.4)
 </details>
 
 ### [`forgeconfigapiport-fabric`](./forgeconfigapiport-fabric)
@@ -365,7 +368,7 @@
 - [26.1.5](./forgeconfigapiport-fabric/26.1.5)
 - [26.2.1](./forgeconfigapiport-fabric/26.2.1)
 - [26.3.1](./forgeconfigapiport-fabric/26.3.1)
-- [26.4.3](./forgeconfigapiport-fabric/26.4.3)
+- [26.4.4](./forgeconfigapiport-fabric/26.4.4)
 </details>
 
 <details>
@@ -469,6 +472,7 @@
 - [26.4.1](./forgeconfigapiport-fabric/26.4.1)
 - [26.4.2](./forgeconfigapiport-fabric/26.4.2)
 - [26.4.3](./forgeconfigapiport-fabric/26.4.3)
+- [26.4.4](./forgeconfigapiport-fabric/26.4.4)
 </details>
 
 ### [`forgeconfigapiport-forge`](./forgeconfigapiport-forge)
@@ -493,7 +497,7 @@
 - [26.1.5](./forgeconfigapiport-forge/26.1.5)
 - [26.2.1](./forgeconfigapiport-forge/26.2.1)
 - [26.3.1](./forgeconfigapiport-forge/26.3.1)
-- [26.4.3](./forgeconfigapiport-forge/26.4.3)
+- [26.4.4](./forgeconfigapiport-forge/26.4.4)
 </details>
 
 <details>
@@ -552,6 +556,7 @@
 - [26.3.1](./forgeconfigapiport-forge/26.3.1)
 - [26.4.2](./forgeconfigapiport-forge/26.4.2)
 - [26.4.3](./forgeconfigapiport-forge/26.4.3)
+- [26.4.4](./forgeconfigapiport-forge/26.4.4)
 </details>
 
 ### [`forgeconfigapiport-neoforge`](./forgeconfigapiport-neoforge)
@@ -576,7 +581,7 @@
 - [26.1.5](./forgeconfigapiport-neoforge/26.1.5)
 - [26.2.1](./forgeconfigapiport-neoforge/26.2.1)
 - [26.3.1](./forgeconfigapiport-neoforge/26.3.1)
-- [26.4.3](./forgeconfigapiport-neoforge/26.4.3)
+- [26.4.4](./forgeconfigapiport-neoforge/26.4.4)
 </details>
 
 <details>
@@ -655,6 +660,7 @@
 - [26.4.1](./forgeconfigapiport-neoforge/26.4.1)
 - [26.4.2](./forgeconfigapiport-neoforge/26.4.2)
 - [26.4.3](./forgeconfigapiport-neoforge/26.4.3)
+- [26.4.4](./forgeconfigapiport-neoforge/26.4.4)
 </details>
 
 </details>
