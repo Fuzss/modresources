@@ -607,7 +607,7 @@
 - [26.1.5](./fuzs/forgeconfigapiport/forgeconfigapiport-common/26.1.5)
 - [26.2.1](./fuzs/forgeconfigapiport/forgeconfigapiport-common/26.2.1)
 - [26.3.1](./fuzs/forgeconfigapiport/forgeconfigapiport-common/26.3.1)
-- [26.4.2](./fuzs/forgeconfigapiport/forgeconfigapiport-common/26.4.2)
+- [26.4.3](./fuzs/forgeconfigapiport/forgeconfigapiport-common/26.4.3)
 </details>
 
 <details>
@@ -704,6 +704,7 @@
 - [26.4.0](./fuzs/forgeconfigapiport/forgeconfigapiport-common/26.4.0)
 - [26.4.1](./fuzs/forgeconfigapiport/forgeconfigapiport-common/26.4.1)
 - [26.4.2](./fuzs/forgeconfigapiport/forgeconfigapiport-common/26.4.2)
+- [26.4.3](./fuzs/forgeconfigapiport/forgeconfigapiport-common/26.4.3)
 </details>
 
 ### [`forgeconfigapiport-common-forgeapi`](./fuzs/forgeconfigapiport/forgeconfigapiport-common-forgeapi)
@@ -728,7 +729,7 @@
 - [26.1.5](./fuzs/forgeconfigapiport/forgeconfigapiport-common-forgeapi/26.1.5)
 - [26.2.1](./fuzs/forgeconfigapiport/forgeconfigapiport-common-forgeapi/26.2.1)
 - [26.3.1](./fuzs/forgeconfigapiport/forgeconfigapiport-common-forgeapi/26.3.1)
-- [26.4.2](./fuzs/forgeconfigapiport/forgeconfigapiport-common-forgeapi/26.4.2)
+- [26.4.3](./fuzs/forgeconfigapiport/forgeconfigapiport-common-forgeapi/26.4.3)
 </details>
 
 <details>
@@ -806,6 +807,7 @@
 - [26.4.0](./fuzs/forgeconfigapiport/forgeconfigapiport-common-forgeapi/26.4.0)
 - [26.4.1](./fuzs/forgeconfigapiport/forgeconfigapiport-common-forgeapi/26.4.1)
 - [26.4.2](./fuzs/forgeconfigapiport/forgeconfigapiport-common-forgeapi/26.4.2)
+- [26.4.3](./fuzs/forgeconfigapiport/forgeconfigapiport-common-forgeapi/26.4.3)
 </details>
 
 ### [`forgeconfigapiport-common-neoforgeapi`](./fuzs/forgeconfigapiport/forgeconfigapiport-common-neoforgeapi)
@@ -830,7 +832,7 @@
 - [26.1.5](./fuzs/forgeconfigapiport/forgeconfigapiport-common-neoforgeapi/26.1.5)
 - [26.2.1](./fuzs/forgeconfigapiport/forgeconfigapiport-common-neoforgeapi/26.2.1)
 - [26.3.1](./fuzs/forgeconfigapiport/forgeconfigapiport-common-neoforgeapi/26.3.1)
-- [26.4.2](./fuzs/forgeconfigapiport/forgeconfigapiport-common-neoforgeapi/26.4.2)
+- [26.4.3](./fuzs/forgeconfigapiport/forgeconfigapiport-common-neoforgeapi/26.4.3)
 </details>
 
 <details>
@@ -908,6 +910,7 @@
 - [26.4.0](./fuzs/forgeconfigapiport/forgeconfigapiport-common-neoforgeapi/26.4.0)
 - [26.4.1](./fuzs/forgeconfigapiport/forgeconfigapiport-common-neoforgeapi/26.4.1)
 - [26.4.2](./fuzs/forgeconfigapiport/forgeconfigapiport-common-neoforgeapi/26.4.2)
+- [26.4.3](./fuzs/forgeconfigapiport/forgeconfigapiport-common-neoforgeapi/26.4.3)
 </details>
 
 ### [`forgeconfigapiport-fabric`](./fuzs/forgeconfigapiport/forgeconfigapiport-fabric)
@@ -938,7 +941,7 @@
 - [26.1.5](./fuzs/forgeconfigapiport/forgeconfigapiport-fabric/26.1.5)
 - [26.2.1](./fuzs/forgeconfigapiport/forgeconfigapiport-fabric/26.2.1)
 - [26.3.1](./fuzs/forgeconfigapiport/forgeconfigapiport-fabric/26.3.1)
-- [26.4.2](./fuzs/forgeconfigapiport/forgeconfigapiport-fabric/26.4.2)
+- [26.4.3](./fuzs/forgeconfigapiport/forgeconfigapiport-fabric/26.4.3)
 </details>
 
 <details>
@@ -1041,6 +1044,7 @@
 - [26.4.0](./fuzs/forgeconfigapiport/forgeconfigapiport-fabric/26.4.0)
 - [26.4.1](./fuzs/forgeconfigapiport/forgeconfigapiport-fabric/26.4.1)
 - [26.4.2](./fuzs/forgeconfigapiport/forgeconfigapiport-fabric/26.4.2)
+- [26.4.3](./fuzs/forgeconfigapiport/forgeconfigapiport-fabric/26.4.3)
 </details>
 
 ### [`forgeconfigapiport-forge`](./fuzs/forgeconfigapiport/forgeconfigapiport-forge)
@@ -1065,7 +1069,7 @@
 - [26.1.5](./fuzs/forgeconfigapiport/forgeconfigapiport-forge/26.1.5)
 - [26.2.1](./fuzs/forgeconfigapiport/forgeconfigapiport-forge/26.2.1)
 - [26.3.1](./fuzs/forgeconfigapiport/forgeconfigapiport-forge/26.3.1)
-- [26.4.2](./fuzs/forgeconfigapiport/forgeconfigapiport-forge/26.4.2)
+- [26.4.3](./fuzs/forgeconfigapiport/forgeconfigapiport-forge/26.4.3)
 </details>
 
 <details>
@@ -1123,6 +1127,7 @@
 - [26.2.1](./fuzs/forgeconfigapiport/forgeconfigapiport-forge/26.2.1)
 - [26.3.1](./fuzs/forgeconfigapiport/forgeconfigapiport-forge/26.3.1)
 - [26.4.2](./fuzs/forgeconfigapiport/forgeconfigapiport-forge/26.4.2)
+- [26.4.3](./fuzs/forgeconfigapiport/forgeconfigapiport-forge/26.4.3)
 </details>
 
 ### [`forgeconfigapiport-neoforge`](./fuzs/forgeconfigapiport/forgeconfigapiport-neoforge)
@@ -1147,7 +1152,7 @@
 - [26.1.5](./fuzs/forgeconfigapiport/forgeconfigapiport-neoforge/26.1.5)
 - [26.2.1](./fuzs/forgeconfigapiport/forgeconfigapiport-neoforge/26.2.1)
 - [26.3.1](./fuzs/forgeconfigapiport/forgeconfigapiport-neoforge/26.3.1)
-- [26.4.2](./fuzs/forgeconfigapiport/forgeconfigapiport-neoforge/26.4.2)
+- [26.4.3](./fuzs/forgeconfigapiport/forgeconfigapiport-neoforge/26.4.3)
 </details>
 
 <details>
@@ -1225,6 +1230,7 @@
 - [26.4.0](./fuzs/forgeconfigapiport/forgeconfigapiport-neoforge/26.4.0)
 - [26.4.1](./fuzs/forgeconfigapiport/forgeconfigapiport-neoforge/26.4.1)
 - [26.4.2](./fuzs/forgeconfigapiport/forgeconfigapiport-neoforge/26.4.2)
+- [26.4.3](./fuzs/forgeconfigapiport/forgeconfigapiport-neoforge/26.4.3)
 </details>
 
 </details>
@@ -3577,7 +3583,7 @@
 - [26.1.16](./fuzs/puzzleslib/puzzleslib-common/26.1.16)
 - [26.2.5](./fuzs/puzzleslib/puzzleslib-common/26.2.5)
 - [26.3.19](./fuzs/puzzleslib/puzzleslib-common/26.3.19)
-- [26.4.4](./fuzs/puzzleslib/puzzleslib-common/26.4.4)
+- [26.4.5](./fuzs/puzzleslib/puzzleslib-common/26.4.5)
 </details>
 
 <details>
@@ -4122,6 +4128,7 @@
 - [26.4.2](./fuzs/puzzleslib/puzzleslib-common/26.4.2)
 - [26.4.3](./fuzs/puzzleslib/puzzleslib-common/26.4.3)
 - [26.4.4](./fuzs/puzzleslib/puzzleslib-common/26.4.4)
+- [26.4.5](./fuzs/puzzleslib/puzzleslib-common/26.4.5)
 </details>
 
 ### [`puzzleslib-fabric`](./fuzs/puzzleslib/puzzleslib-fabric)
@@ -4155,7 +4162,7 @@
 - [26.1.16](./fuzs/puzzleslib/puzzleslib-fabric/26.1.16)
 - [26.2.5](./fuzs/puzzleslib/puzzleslib-fabric/26.2.5)
 - [26.3.19](./fuzs/puzzleslib/puzzleslib-fabric/26.3.19)
-- [26.4.4](./fuzs/puzzleslib/puzzleslib-fabric/26.4.4)
+- [26.4.5](./fuzs/puzzleslib/puzzleslib-fabric/26.4.5)
 </details>
 
 <details>
@@ -4700,6 +4707,7 @@
 - [26.4.2](./fuzs/puzzleslib/puzzleslib-fabric/26.4.2)
 - [26.4.3](./fuzs/puzzleslib/puzzleslib-fabric/26.4.3)
 - [26.4.4](./fuzs/puzzleslib/puzzleslib-fabric/26.4.4)
+- [26.4.5](./fuzs/puzzleslib/puzzleslib-fabric/26.4.5)
 </details>
 
 ### [`puzzleslib-forge`](./fuzs/puzzleslib/puzzleslib-forge)
@@ -5034,7 +5042,7 @@
 - [26.1.16](./fuzs/puzzleslib/puzzleslib-neoforge/26.1.16)
 - [26.2.5](./fuzs/puzzleslib/puzzleslib-neoforge/26.2.5)
 - [26.3.19](./fuzs/puzzleslib/puzzleslib-neoforge/26.3.19)
-- [26.4.4](./fuzs/puzzleslib/puzzleslib-neoforge/26.4.4)
+- [26.4.5](./fuzs/puzzleslib/puzzleslib-neoforge/26.4.5)
 </details>
 
 <details>
@@ -5343,6 +5351,7 @@
 - [26.4.2](./fuzs/puzzleslib/puzzleslib-neoforge/26.4.2)
 - [26.4.3](./fuzs/puzzleslib/puzzleslib-neoforge/26.4.3)
 - [26.4.4](./fuzs/puzzleslib/puzzleslib-neoforge/26.4.4)
+- [26.4.5](./fuzs/puzzleslib/puzzleslib-neoforge/26.4.5)
 </details>
 
 </details>
