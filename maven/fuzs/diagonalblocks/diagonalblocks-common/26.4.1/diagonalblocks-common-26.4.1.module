@@ -1,0 +1,126 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "fuzs.diagonalblocks",
+    "module": "diagonalblocks-common",
+    "version": "26.4.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "fuzs.puzzleslib",
+          "module": "puzzleslib-common",
+          "version": {
+            "requires": "26.4.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "diagonalblocks-common-26.4.1.jar",
+          "url": "diagonalblocks-common-26.4.1.jar",
+          "size": 117359,
+          "sha512": "2410d98f9e4d6f3ea2419429d8f0fa817080272780683a328ce81b06092c2e726e73de4276ee32b1e9087a1ad38136bebda5f7189642ee8b7db8b4a8c73aa59c",
+          "sha256": "c496f98f1d9070e879cfaeca2ed3a88581c93d6022552a7a231c8a66c8064876",
+          "sha1": "983ed1b539ddda17bf5f20c896cadade87615dd9",
+          "md5": "9b1a834ccf091229bf179b85c0b5cc37"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "diagonalblocks-common-26.4.1.jar",
+          "url": "diagonalblocks-common-26.4.1.jar",
+          "size": 117359,
+          "sha512": "2410d98f9e4d6f3ea2419429d8f0fa817080272780683a328ce81b06092c2e726e73de4276ee32b1e9087a1ad38136bebda5f7189642ee8b7db8b4a8c73aa59c",
+          "sha256": "c496f98f1d9070e879cfaeca2ed3a88581c93d6022552a7a231c8a66c8064876",
+          "sha1": "983ed1b539ddda17bf5f20c896cadade87615dd9",
+          "md5": "9b1a834ccf091229bf179b85c0b5cc37"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "diagonalblocks-common-26.4.1-sources.jar",
+          "url": "diagonalblocks-common-26.4.1-sources.jar",
+          "size": 72331,
+          "sha512": "f41e57061ed52bed2dec7205a55ee0b2e35c701a893fda02abcab80bbc03c9da68c691db66b2cdef25962688df7655c8461a13adbf8da605b4af633abe8858c4",
+          "sha256": "b944866f400e8969a2e2439656950b9c33d237b7101688e0afa3094d7057465b",
+          "sha1": "454d17f01dd8d6a80b58ea6f3cd4aaaf362c2760",
+          "md5": "adf018b30fd71db76dc56b4571434758"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "diagonalblocks-common-26.4.1-javadoc.jar",
+          "url": "diagonalblocks-common-26.4.1-javadoc.jar",
+          "size": 4353035,
+          "sha512": "6d7bc645105ca3febd78d4d39f36d2b9e577afce09149c96796b0aca240c789925e74f6c7803c594b7a6efd477c78f6f9a84e7743a52cf97258a26246f657f99",
+          "sha256": "db2ebbc1f75bfcbb2099e9006d2787702dba2451d4c4bce821ccf6787657d651",
+          "sha1": "abb52fb84a5bb1f99a32c2e7e698e1e4a655562c",
+          "md5": "7d78868fe66267bb8ff076431634c2bf"
+        }
+      ]
+    },
+    {
+      "name": "accessTransformersElements",
+      "attributes": {
+        "org.gradle.category": "accesstransformer"
+      },
+      "files": [
+        {
+          "name": "diagonalblocks-common-26.4.1-accesstransformer.cfg",
+          "url": "diagonalblocks-common-26.4.1-accesstransformer.cfg",
+          "size": 0,
+          "sha512": "cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+          "md5": "d41d8cd98f00b204e9800998ecf8427e"
+        }
+      ]
+    }
+  ]
+}

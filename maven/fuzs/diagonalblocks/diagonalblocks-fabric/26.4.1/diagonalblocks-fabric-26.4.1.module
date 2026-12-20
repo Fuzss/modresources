@@ -1,0 +1,139 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "fuzs.diagonalblocks",
+    "module": "diagonalblocks-fabric",
+    "version": "26.4.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.170.0+26.4.1"
+          }
+        },
+        {
+          "group": "fuzs.puzzleslib",
+          "module": "puzzleslib-fabric",
+          "version": {
+            "requires": "26.4.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "diagonalblocks-fabric-26.4.1.jar",
+          "url": "diagonalblocks-fabric-26.4.1.jar",
+          "size": 125195,
+          "sha512": "9c0161c99fd60a8e8657253968caa1e26727b382e02108ee7e839cd3fbcc3bc5007a6cb536a5177dec24fdfd135d2d7cece391bc69a46894fadb4f1d9ace0077",
+          "sha256": "3e14e74f2c88ea2ea79b2cfbc199bacb6014427975c008e2c0d585d094b1a68e",
+          "sha1": "efb124c24d2d5ef17bf3c1be86acd06b46aa3c25",
+          "md5": "81043eadb8313ec4e75e56fa55f223c5"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.20.1"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.170.0+26.4.1"
+          }
+        },
+        {
+          "group": "fuzs.puzzleslib",
+          "module": "puzzleslib-fabric",
+          "version": {
+            "requires": "26.4.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "diagonalblocks-fabric-26.4.1.jar",
+          "url": "diagonalblocks-fabric-26.4.1.jar",
+          "size": 125195,
+          "sha512": "9c0161c99fd60a8e8657253968caa1e26727b382e02108ee7e839cd3fbcc3bc5007a6cb536a5177dec24fdfd135d2d7cece391bc69a46894fadb4f1d9ace0077",
+          "sha256": "3e14e74f2c88ea2ea79b2cfbc199bacb6014427975c008e2c0d585d094b1a68e",
+          "sha1": "efb124c24d2d5ef17bf3c1be86acd06b46aa3c25",
+          "md5": "81043eadb8313ec4e75e56fa55f223c5"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "diagonalblocks-fabric-26.4.1-sources.jar",
+          "url": "diagonalblocks-fabric-26.4.1-sources.jar",
+          "size": 75600,
+          "sha512": "da3594b3ca8fe549b96545772e3696d247e141a96ee717ec051ad2ae883c64e98eb2569d4daaf85ae24bdeb00b0921e62747e066468255c5d31e677016717e28",
+          "sha256": "6ffa31c5f8a09b212dbb2bf84fe616be3d35defb2777a72f0507447f8cb5ed2d",
+          "sha1": "bc9a108c9b52a3e25bd6326f0a839093dbabe101",
+          "md5": "381df299af3787171f44e8b0d29414be"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "diagonalblocks-fabric-26.4.1-javadoc.jar",
+          "url": "diagonalblocks-fabric-26.4.1-javadoc.jar",
+          "size": 4366586,
+          "sha512": "6c8ca358576b630a31ea4801b09d6eed75c37fa50b4b4d961a58d00d9221bec106742067834c1301ce8f57feaaaf631fc71e8442cc3cde6dfc634636ca2372fa",
+          "sha256": "869632745b75acb38920efb61408d18333bc31c24b0d2cba1da4d8c5662d9fca",
+          "sha1": "13f7e487295ff00ff4030af83b5a5c6c3e3626e9",
+          "md5": "4f3d9638ee7503c14c7f60697697631b"
+        }
+      ]
+    }
+  ]
+}
