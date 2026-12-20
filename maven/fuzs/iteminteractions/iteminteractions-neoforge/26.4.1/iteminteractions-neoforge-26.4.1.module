@@ -1,0 +1,135 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "fuzs.iteminteractions",
+    "module": "iteminteractions-neoforge",
+    "version": "26.4.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "fuzs.puzzleslib",
+          "module": "puzzleslib-neoforge",
+          "version": {
+            "requires": "26.4.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "iteminteractions-neoforge-26.4.1.jar",
+          "url": "iteminteractions-neoforge-26.4.1.jar",
+          "size": 225691,
+          "sha512": "354ce9e44893374bfc66986a769bf12540260b35d4c83486237d47d61df41c00944eaf0ccb31b455f77059f86b9aa281ca30c2b9e6ad64f421326799142e1d35",
+          "sha256": "d8de60f769c772e4217b243b3ab3d8fd7791c02c0fb5af6e4a8c7fee695cb184",
+          "sha1": "96b101776062ee98615ea16e4a1a34d6d7182855",
+          "md5": "04580b0b8454535d4a355d4fcac9dec1"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "fuzs.puzzleslib",
+          "module": "puzzleslib-neoforge",
+          "version": {
+            "requires": "26.4.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "iteminteractions-neoforge-26.4.1.jar",
+          "url": "iteminteractions-neoforge-26.4.1.jar",
+          "size": 225691,
+          "sha512": "354ce9e44893374bfc66986a769bf12540260b35d4c83486237d47d61df41c00944eaf0ccb31b455f77059f86b9aa281ca30c2b9e6ad64f421326799142e1d35",
+          "sha256": "d8de60f769c772e4217b243b3ab3d8fd7791c02c0fb5af6e4a8c7fee695cb184",
+          "sha1": "96b101776062ee98615ea16e4a1a34d6d7182855",
+          "md5": "04580b0b8454535d4a355d4fcac9dec1"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "iteminteractions-neoforge-26.4.1-sources.jar",
+          "url": "iteminteractions-neoforge-26.4.1-sources.jar",
+          "size": 122288,
+          "sha512": "3ee45b521a8b6ff48af34623c0af51fab4ab02a992ce1ccc4c0773464b9437e113558a6ef3e1421268fad1045b7c57e60aa051db7d8b740f45f2556ad95e0a38",
+          "sha256": "e88a3aab6466dcccdfe7912e72369919a69707048b0e879c4221a007f75dbe62",
+          "sha1": "adb71b344d777e86412539691debcc043dc141d8",
+          "md5": "0106a7e975d4e57ab1e16602d835cb72"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "iteminteractions-neoforge-26.4.1-javadoc.jar",
+          "url": "iteminteractions-neoforge-26.4.1-javadoc.jar",
+          "size": 4536043,
+          "sha512": "e2dc12f838039446a2fd54302168eabee298ff01611933a38f9d36a9cb54068aca2ebd91926b27961eb23ed8fa2020b52152805ef57dba16d7cceb6dae2bff67",
+          "sha256": "6c79a52afdb3351084894b0cd314600cdb21edeee0207221af5d6599e3e73d81",
+          "sha1": "bd63faa0e69041be2b54af4c2d5771b4093bb517",
+          "md5": "7df20428f0f375cd6911147192893c39"
+        }
+      ]
+    },
+    {
+      "name": "accessTransformersElements",
+      "attributes": {
+        "org.gradle.category": "accesstransformer"
+      },
+      "files": [
+        {
+          "name": "iteminteractions-neoforge-26.4.1-accesstransformer.cfg",
+          "url": "iteminteractions-neoforge-26.4.1-accesstransformer.cfg",
+          "size": 0,
+          "sha512": "cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+          "md5": "d41d8cd98f00b204e9800998ecf8427e"
+        }
+      ]
+    }
+  ]
+}
