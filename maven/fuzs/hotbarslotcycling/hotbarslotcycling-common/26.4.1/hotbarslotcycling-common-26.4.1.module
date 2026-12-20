@@ -1,0 +1,126 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "fuzs.hotbarslotcycling",
+    "module": "hotbarslotcycling-common",
+    "version": "26.4.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "fuzs.puzzleslib",
+          "module": "puzzleslib-common",
+          "version": {
+            "requires": "26.4.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "hotbarslotcycling-common-26.4.1.jar",
+          "url": "hotbarslotcycling-common-26.4.1.jar",
+          "size": 45336,
+          "sha512": "bd5d5885513a5bff36a2470f28600e825445c33f6bd087b6b5824ff115f628d7fc0d6e8247b1a6d4556ac30b1c805241dba0582e7dd605245f8938d15a6946ba",
+          "sha256": "24e946c384fc7ae8247a1b3cb750abcbd9c5e1f54e45d78adbb3948aa4682445",
+          "sha1": "5d6a13c5fa3a9be4deb3e68cf23d324e78c08ec7",
+          "md5": "f714740fd91b1f8b83da68a95b337257"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "hotbarslotcycling-common-26.4.1.jar",
+          "url": "hotbarslotcycling-common-26.4.1.jar",
+          "size": 45336,
+          "sha512": "bd5d5885513a5bff36a2470f28600e825445c33f6bd087b6b5824ff115f628d7fc0d6e8247b1a6d4556ac30b1c805241dba0582e7dd605245f8938d15a6946ba",
+          "sha256": "24e946c384fc7ae8247a1b3cb750abcbd9c5e1f54e45d78adbb3948aa4682445",
+          "sha1": "5d6a13c5fa3a9be4deb3e68cf23d324e78c08ec7",
+          "md5": "f714740fd91b1f8b83da68a95b337257"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "hotbarslotcycling-common-26.4.1-sources.jar",
+          "url": "hotbarslotcycling-common-26.4.1-sources.jar",
+          "size": 34103,
+          "sha512": "63740fedb8133b23798b16c85f8d4adf98cc92415feef6f0c0dbaabcf75cc7b667b5af2edf5c70614379936b1911e177c79e479a26a8573de7575bc7342c6b1d",
+          "sha256": "9d8d7b6939ec7d7e436d1315dce2c70a361b6d689678fa73ad8515c0c840c8c1",
+          "sha1": "a00d61d8258dd5d2ee26c801c7019ec1a5d3d486",
+          "md5": "797757f1741df0193e98542c0bd33c71"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "hotbarslotcycling-common-26.4.1-javadoc.jar",
+          "url": "hotbarslotcycling-common-26.4.1-javadoc.jar",
+          "size": 4225454,
+          "sha512": "f164105a341f1e13fab7f78c7e3c344eae22f3b57533807a11fe43905d73323568f7b5a38d99ef7936ca295ffe41a88b83134311e7f67c8934b8536d56dd5084",
+          "sha256": "49d8f7e92b22f2930b65e8a1c0635fc0d987011b256920e6e78521a92832ad66",
+          "sha1": "baa79b69c358d067958b01926d3ef5bc94b227d1",
+          "md5": "baaf3204e5d5bb80b030ef2e6d819b86"
+        }
+      ]
+    },
+    {
+      "name": "accessTransformersElements",
+      "attributes": {
+        "org.gradle.category": "accesstransformer"
+      },
+      "files": [
+        {
+          "name": "hotbarslotcycling-common-26.4.1-accesstransformer.cfg",
+          "url": "hotbarslotcycling-common-26.4.1-accesstransformer.cfg",
+          "size": 0,
+          "sha512": "cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+          "md5": "d41d8cd98f00b204e9800998ecf8427e"
+        }
+      ]
+    }
+  ]
+}

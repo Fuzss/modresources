@@ -1,0 +1,135 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "fuzs.hotbarslotcycling",
+    "module": "hotbarslotcycling-neoforge",
+    "version": "26.4.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "fuzs.puzzleslib",
+          "module": "puzzleslib-neoforge",
+          "version": {
+            "requires": "26.4.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "hotbarslotcycling-neoforge-26.4.1.jar",
+          "url": "hotbarslotcycling-neoforge-26.4.1.jar",
+          "size": 49336,
+          "sha512": "21498642fed2d8f7627b9c6e333857f2853121a938b954f198d427e934178f21a5ce0e467fb635fba632483a83dd06015d939df42fcbe48275ecdcbbf56c30df",
+          "sha256": "46e582ff23ebea69dbf16dbb856daf0b2f63ba73b536e6b930e1a248c122b105",
+          "sha1": "1f845aedff46ae4069f87aaa0ddfdd303ae21447",
+          "md5": "d5892d038d50226a5bdbbcff2db548dc"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "fuzs.puzzleslib",
+          "module": "puzzleslib-neoforge",
+          "version": {
+            "requires": "26.4.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "hotbarslotcycling-neoforge-26.4.1.jar",
+          "url": "hotbarslotcycling-neoforge-26.4.1.jar",
+          "size": 49336,
+          "sha512": "21498642fed2d8f7627b9c6e333857f2853121a938b954f198d427e934178f21a5ce0e467fb635fba632483a83dd06015d939df42fcbe48275ecdcbbf56c30df",
+          "sha256": "46e582ff23ebea69dbf16dbb856daf0b2f63ba73b536e6b930e1a248c122b105",
+          "sha1": "1f845aedff46ae4069f87aaa0ddfdd303ae21447",
+          "md5": "d5892d038d50226a5bdbbcff2db548dc"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "hotbarslotcycling-neoforge-26.4.1-sources.jar",
+          "url": "hotbarslotcycling-neoforge-26.4.1-sources.jar",
+          "size": 36104,
+          "sha512": "9205edc66c51e0427a6d2a073ca856b11e2fc3dfb535fcc1b8d6a8f77ff23376530e24181e81c0c5cb1a1f8f56e9ce4b6e22a8cdaaf15e7fa2cf0c0db9a612d5",
+          "sha256": "2bb3786d98de8528ffb1300376fbf108a934695d1a59b068db5281e35fa871e5",
+          "sha1": "cfddb965300b5b09e958fadca82e28213bc73fa6",
+          "md5": "65839b8eedb21a31cb92c3d17a319f0a"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "hotbarslotcycling-neoforge-26.4.1-javadoc.jar",
+          "url": "hotbarslotcycling-neoforge-26.4.1-javadoc.jar",
+          "size": 4237743,
+          "sha512": "3d06adb993868f6c65d4ed5873ed23f8ea54c8fe4f2172d0164ce7b8b43c2bce482f0707783819fc3e3c57bd43945560efe4a94aa8a38a0e04f84510b8a99baf",
+          "sha256": "78a991c3c7a52727a3eeba1d5eec88218a82c306c6d107484926ee33d7785eda",
+          "sha1": "1fa09c326345320a3dfede683d1766a623baaa7d",
+          "md5": "5e330a7cf29b2db93805617f303d4467"
+        }
+      ]
+    },
+    {
+      "name": "accessTransformersElements",
+      "attributes": {
+        "org.gradle.category": "accesstransformer"
+      },
+      "files": [
+        {
+          "name": "hotbarslotcycling-neoforge-26.4.1-accesstransformer.cfg",
+          "url": "hotbarslotcycling-neoforge-26.4.1-accesstransformer.cfg",
+          "size": 0,
+          "sha512": "cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+          "md5": "d41d8cd98f00b204e9800998ecf8427e"
+        }
+      ]
+    }
+  ]
+}
