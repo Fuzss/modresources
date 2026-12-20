@@ -1,0 +1,126 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "fuzs.statuemenus",
+    "module": "statuemenus-common",
+    "version": "26.4.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "fuzs.puzzleslib",
+          "module": "puzzleslib-common",
+          "version": {
+            "requires": "26.4.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "statuemenus-common-26.4.1.jar",
+          "url": "statuemenus-common-26.4.1.jar",
+          "size": 274417,
+          "sha512": "9118d071967a9eddfc0f711854d54135506ab18853aab1a46fd5d951971f336232c781592cc3148fdfa932bb31ddd3ebe2e7451efdc16e084ca247ba9757bb81",
+          "sha256": "92863146cf7435e31dccdd2a55fe61c5c8fb9448c21ef986994a1592a0daca0a",
+          "sha1": "1edaf58c207945deb34e3f09b278e8d4194af9fc",
+          "md5": "5712aef73f2815c825e5440d9b619a97"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "statuemenus-common-26.4.1.jar",
+          "url": "statuemenus-common-26.4.1.jar",
+          "size": 274417,
+          "sha512": "9118d071967a9eddfc0f711854d54135506ab18853aab1a46fd5d951971f336232c781592cc3148fdfa932bb31ddd3ebe2e7451efdc16e084ca247ba9757bb81",
+          "sha256": "92863146cf7435e31dccdd2a55fe61c5c8fb9448c21ef986994a1592a0daca0a",
+          "sha1": "1edaf58c207945deb34e3f09b278e8d4194af9fc",
+          "md5": "5712aef73f2815c825e5440d9b619a97"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "statuemenus-common-26.4.1-sources.jar",
+          "url": "statuemenus-common-26.4.1-sources.jar",
+          "size": 171532,
+          "sha512": "a741aaf214b08b2281c1d545904b1b062d937e9a83088c3c68714584997ff26caedae892fb25de684d76193d3213c95ef42baa459b4350de9d31f1b6641fb911",
+          "sha256": "8984829483dd614271dc6f19c2c890693e821b0047160b6895c8484f64ef8bb9",
+          "sha1": "3f32d36bb655d17efccfd96ae2136c0c44af02b2",
+          "md5": "a5e408a1886e8cecf5f9a7a7ca86de44"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "statuemenus-common-26.4.1-javadoc.jar",
+          "url": "statuemenus-common-26.4.1-javadoc.jar",
+          "size": 4491070,
+          "sha512": "54208ce56fda3392c301e8a4c4d4a6b7e57faa1ed588a089cadaf69c9f6f5bfbf73c8d960850815767aa9f807def57419434c3fb2e1f103a6f6b9d14c524a2b9",
+          "sha256": "039637f47820f66acfeefcfa2c843ffde071056d212a7d1206749e11495b9cd4",
+          "sha1": "d7e56a946d54ab4ec270b8b33d6af215a9faa072",
+          "md5": "c90fcacec01bebbcded389e4e0c89540"
+        }
+      ]
+    },
+    {
+      "name": "accessTransformersElements",
+      "attributes": {
+        "org.gradle.category": "accesstransformer"
+      },
+      "files": [
+        {
+          "name": "statuemenus-common-26.4.1-accesstransformer.cfg",
+          "url": "statuemenus-common-26.4.1-accesstransformer.cfg",
+          "size": 227,
+          "sha512": "c478b448040426940109c8bac5b8907d7a2e75de45c69d345dde7ef81c7afcdf7178807c929c62e8ee5d76be94efc54e6fc8383d7ae6f1891d011e96c637e783",
+          "sha256": "daa457cd57285964e3849efdd457f92c220862cf20cdfcd56c0c00c500524c9f",
+          "sha1": "4991b8b91e62b74cb45177a1e71b2af5ab55f5ac",
+          "md5": "7aa3eee2dce538c15bddde244dc57722"
+        }
+      ]
+    }
+  ]
+}

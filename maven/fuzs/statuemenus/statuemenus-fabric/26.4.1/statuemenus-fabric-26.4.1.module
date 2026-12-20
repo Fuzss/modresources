@@ -1,0 +1,139 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "fuzs.statuemenus",
+    "module": "statuemenus-fabric",
+    "version": "26.4.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.170.0+26.4.1"
+          }
+        },
+        {
+          "group": "fuzs.puzzleslib",
+          "module": "puzzleslib-fabric",
+          "version": {
+            "requires": "26.4.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "statuemenus-fabric-26.4.1.jar",
+          "url": "statuemenus-fabric-26.4.1.jar",
+          "size": 281842,
+          "sha512": "54cf37ef0d9718f5232137c3c478f81022ca98ef572334238d2e69705bb785cec052c394dd03eb7133a1293fa76b5237995de466d6dc446134afe49d2a735fa4",
+          "sha256": "3dcbbc900dd86c7a0845ca2b780b67d9d9f1cdcc3cf15c1216ca53cd095b6d38",
+          "sha1": "f01f7ea65c5466fb05bd91a2c74fa25d621e9977",
+          "md5": "1f3041c21182678577c4c1add779b87e"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.20.1"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.170.0+26.4.1"
+          }
+        },
+        {
+          "group": "fuzs.puzzleslib",
+          "module": "puzzleslib-fabric",
+          "version": {
+            "requires": "26.4.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "statuemenus-fabric-26.4.1.jar",
+          "url": "statuemenus-fabric-26.4.1.jar",
+          "size": 281842,
+          "sha512": "54cf37ef0d9718f5232137c3c478f81022ca98ef572334238d2e69705bb785cec052c394dd03eb7133a1293fa76b5237995de466d6dc446134afe49d2a735fa4",
+          "sha256": "3dcbbc900dd86c7a0845ca2b780b67d9d9f1cdcc3cf15c1216ca53cd095b6d38",
+          "sha1": "f01f7ea65c5466fb05bd91a2c74fa25d621e9977",
+          "md5": "1f3041c21182678577c4c1add779b87e"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "statuemenus-fabric-26.4.1-sources.jar",
+          "url": "statuemenus-fabric-26.4.1-sources.jar",
+          "size": 173291,
+          "sha512": "e54ae2be1278f3dbf3b529001b2a34ca1950fb93416a192fac27518fda265a8f353948417dfe07626655916f3bccad58564ebbf003ae74f780289ec89631d0af",
+          "sha256": "20e3c54827901e3ee5ca830f6596ef06d7d389cdfc5b72305ca05846c236399b",
+          "sha1": "0f4ea51dd5b4a5da042f89df20f7c81ca81eb1d8",
+          "md5": "5a51696091f19a6e76790e56e880f786"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "statuemenus-fabric-26.4.1-javadoc.jar",
+          "url": "statuemenus-fabric-26.4.1-javadoc.jar",
+          "size": 4504067,
+          "sha512": "e27044756fce85c616099d05c5be42b61b0f4a7209ad1e6e6fed34eadf17315ff9cb967e73783522057c78d45327eecc1a29d161beb71d4ab05dbe30f13ff973",
+          "sha256": "a7208bd5a341aff2cc7797a91731f66dd11323e1c156e4478e52d05c4b9af3a4",
+          "sha1": "a461de9d6b3638a212f7b40f07aff3e9e95e5ccf",
+          "md5": "0aad8f3d0b258ca3da78b2e2c4e3dbcf"
+        }
+      ]
+    }
+  ]
+}
