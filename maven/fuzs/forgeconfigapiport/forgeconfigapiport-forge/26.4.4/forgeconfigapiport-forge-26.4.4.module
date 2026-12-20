@@ -1,0 +1,109 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "fuzs.forgeconfigapiport",
+    "module": "forgeconfigapiport-forge",
+    "version": "26.4.4",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "forgeconfigapiport-forge-26.4.4.jar",
+          "url": "forgeconfigapiport-forge-26.4.4.jar",
+          "size": 81027,
+          "sha512": "ad991eb6535876038708b94badc80fb369038cc12aab39ce1659ac1fffdb8718148296fe5aa693b365f10ddb6e44decaf3d89b86436f3092338a5e6c56cce671",
+          "sha256": "184be78e6690af426e354ee0543d083ff7115a3c39d60353109417a23e223077",
+          "sha1": "efbe54bf0ec81ce871d7c7f0d3d7c9e9b16d0f7b",
+          "md5": "367cbd4b8a2efdfe48ea0e25a5675563"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.minecraftforge",
+          "module": "forge",
+          "version": {
+            "requires": "26.4.1-68.0.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "forgeconfigapiport-forge-26.4.4.jar",
+          "url": "forgeconfigapiport-forge-26.4.4.jar",
+          "size": 81027,
+          "sha512": "ad991eb6535876038708b94badc80fb369038cc12aab39ce1659ac1fffdb8718148296fe5aa693b365f10ddb6e44decaf3d89b86436f3092338a5e6c56cce671",
+          "sha256": "184be78e6690af426e354ee0543d083ff7115a3c39d60353109417a23e223077",
+          "sha1": "efbe54bf0ec81ce871d7c7f0d3d7c9e9b16d0f7b",
+          "md5": "367cbd4b8a2efdfe48ea0e25a5675563"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "forgeconfigapiport-forge-26.4.4-sources.jar",
+          "url": "forgeconfigapiport-forge-26.4.4-sources.jar",
+          "size": 49842,
+          "sha512": "048487714ce00023f56ab57d196e108c9b0fd07c3dff8a380297b845ac72714163c82425d047dcf6867c7f904a69c5b184e527098c7118dc74ef45bc1381b603",
+          "sha256": "0a0c3d9870f6959e06b75c05519bd62f3c1852ab97bc07963b474473f07a2517",
+          "sha1": "210378e7f6e818dee274e4b7c06c8bd2dcf858b7",
+          "md5": "3329ca3d09bf3929de2f14faab8730b5"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "forgeconfigapiport-forge-26.4.4-javadoc.jar",
+          "url": "forgeconfigapiport-forge-26.4.4-javadoc.jar",
+          "size": 4297209,
+          "sha512": "7df7aef55a249d83955c74686d9abb84c1b0fe32d07964c9c92419cf478080cea6c812decdd2cd4e668ff3036f4175867ad59afa052a167e3e4c85a30f639fc2",
+          "sha256": "f78c9d7c2bb2aa9bf8ed2082de9d565d80f2da0a16925164436877d532fc9b68",
+          "sha1": "1aab5b89921b42ef6934cf5641ab084e974a4180",
+          "md5": "037261d095b942c73962d8c000d7ed90"
+        }
+      ]
+    }
+  ]
+}
