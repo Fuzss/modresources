@@ -1,0 +1,117 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "fuzs.puzzleslib",
+    "module": "puzzleslib-neoforge",
+    "version": "26.4.6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "puzzleslib-neoforge-26.4.6.jar",
+          "url": "puzzleslib-neoforge-26.4.6.jar",
+          "size": 1027398,
+          "sha512": "5b948b063cc2483e974f672b5a7cbc98a706981b9faf31f5d2f9221b659c9d7a33d8fc0fb2e1cbd0d9e21a03914178000e1f394bc834d03e94bde96da0e66b4e",
+          "sha256": "5c2825e8937b3313adcddc2ee0920d57703f178dafb6841e6ad4d6a9bc2f96dc",
+          "sha1": "9ffb862fcaa17b851611dc22f7b1b8b1779d9e2d",
+          "md5": "aa880fafb6512b7e58ca000d8f1f8ae7"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "puzzleslib-neoforge-26.4.6.jar",
+          "url": "puzzleslib-neoforge-26.4.6.jar",
+          "size": 1027398,
+          "sha512": "5b948b063cc2483e974f672b5a7cbc98a706981b9faf31f5d2f9221b659c9d7a33d8fc0fb2e1cbd0d9e21a03914178000e1f394bc834d03e94bde96da0e66b4e",
+          "sha256": "5c2825e8937b3313adcddc2ee0920d57703f178dafb6841e6ad4d6a9bc2f96dc",
+          "sha1": "9ffb862fcaa17b851611dc22f7b1b8b1779d9e2d",
+          "md5": "aa880fafb6512b7e58ca000d8f1f8ae7"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "puzzleslib-neoforge-26.4.6-sources.jar",
+          "url": "puzzleslib-neoforge-26.4.6-sources.jar",
+          "size": 538722,
+          "sha512": "6b0392a34baa635f4b190d8947f2e32c0e9b058b7495a77c64c484d7b464d1235ed5d00fb643c7ef8b2eab31e7705ec30e9f3943dce4befede006b92b02183c3",
+          "sha256": "c006033c2900fd897896efec246ea18e05b635aab3bb699fe9e234652a688bac",
+          "sha1": "87dfeb24806a7d92dfab8e5113886746f51e694d",
+          "md5": "8ac49d2d0e0993a78e0709519d32e30d"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "puzzleslib-neoforge-26.4.6-javadoc.jar",
+          "url": "puzzleslib-neoforge-26.4.6-javadoc.jar",
+          "size": 6830066,
+          "sha512": "f3d79d8a7e81c56d7686a548dca5ad490fb5afed875c400788256491ef665a8a1c234efdb4f255e683ce08cd3d0989f7f932fe7dd824c06f7ee91d35894a2d76",
+          "sha256": "45636ea1e96bc701b675029538a693debf8f90ecb463f1650522dbcd73810413",
+          "sha1": "bf07ad0b317ab6171fb0404eb0ec71e0a279cecf",
+          "md5": "97c5f98fbfed5792418680291274d36b"
+        }
+      ]
+    },
+    {
+      "name": "accessTransformersElements",
+      "attributes": {
+        "org.gradle.category": "accesstransformer"
+      },
+      "files": [
+        {
+          "name": "puzzleslib-neoforge-26.4.6-accesstransformer.cfg",
+          "url": "puzzleslib-neoforge-26.4.6-accesstransformer.cfg",
+          "size": 107756,
+          "sha512": "9fe5f7f1e669db10cae3fca8828b986022a23160e2e64fc656bc05844a45cf3a14741fb69fe74d5a3238e6b8f8776bda76b60cb8ac1290f8d840a9dd300c1463",
+          "sha256": "a105124b47dc8c9577e719d89d33f8d624d05f1fec4642ac335546569031246e",
+          "sha1": "3af22938b334cdc60e1c8df79f7ddfb0c6ff8196",
+          "md5": "e6b6f3ae7dd3889a3cf61b28a38456b6"
+        }
+      ]
+    }
+  ]
+}
