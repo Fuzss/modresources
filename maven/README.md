@@ -1489,7 +1489,7 @@
 - [26.1.10](./fuzs/iteminteractions/iteminteractions-common/26.1.10)
 - [26.2.2](./fuzs/iteminteractions/iteminteractions-common/26.2.2)
 - [26.3.5](./fuzs/iteminteractions/iteminteractions-common/26.3.5)
-- [26.4.1](./fuzs/iteminteractions/iteminteractions-common/26.4.1)
+- [26.4.2](./fuzs/iteminteractions/iteminteractions-common/26.4.2)
 </details>
 
 <details>
@@ -1554,6 +1554,7 @@
 - [26.3.5](./fuzs/iteminteractions/iteminteractions-common/26.3.5)
 - [26.4.0](./fuzs/iteminteractions/iteminteractions-common/26.4.0)
 - [26.4.1](./fuzs/iteminteractions/iteminteractions-common/26.4.1)
+- [26.4.2](./fuzs/iteminteractions/iteminteractions-common/26.4.2)
 </details>
 
 ### [`iteminteractions-fabric`](./fuzs/iteminteractions/iteminteractions-fabric)
@@ -1575,7 +1576,7 @@
 - [26.1.10](./fuzs/iteminteractions/iteminteractions-fabric/26.1.10)
 - [26.2.2](./fuzs/iteminteractions/iteminteractions-fabric/26.2.2)
 - [26.3.5](./fuzs/iteminteractions/iteminteractions-fabric/26.3.5)
-- [26.4.1](./fuzs/iteminteractions/iteminteractions-fabric/26.4.1)
+- [26.4.2](./fuzs/iteminteractions/iteminteractions-fabric/26.4.2)
 </details>
 
 <details>
@@ -1640,6 +1641,7 @@
 - [26.3.5](./fuzs/iteminteractions/iteminteractions-fabric/26.3.5)
 - [26.4.0](./fuzs/iteminteractions/iteminteractions-fabric/26.4.0)
 - [26.4.1](./fuzs/iteminteractions/iteminteractions-fabric/26.4.1)
+- [26.4.2](./fuzs/iteminteractions/iteminteractions-fabric/26.4.2)
 </details>
 
 ### [`iteminteractions-forge`](./fuzs/iteminteractions/iteminteractions-forge)
@@ -1679,7 +1681,7 @@
 - [26.1.10](./fuzs/iteminteractions/iteminteractions-neoforge/26.1.10)
 - [26.2.2](./fuzs/iteminteractions/iteminteractions-neoforge/26.2.2)
 - [26.3.5](./fuzs/iteminteractions/iteminteractions-neoforge/26.3.5)
-- [26.4.1](./fuzs/iteminteractions/iteminteractions-neoforge/26.4.1)
+- [26.4.2](./fuzs/iteminteractions/iteminteractions-neoforge/26.4.2)
 </details>
 
 <details>
@@ -1744,6 +1746,7 @@
 - [26.3.5](./fuzs/iteminteractions/iteminteractions-neoforge/26.3.5)
 - [26.4.0](./fuzs/iteminteractions/iteminteractions-neoforge/26.4.0)
 - [26.4.1](./fuzs/iteminteractions/iteminteractions-neoforge/26.4.1)
+- [26.4.2](./fuzs/iteminteractions/iteminteractions-neoforge/26.4.2)
 </details>
 
 </details>
