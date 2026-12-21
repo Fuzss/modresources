@@ -22,7 +22,7 @@
 - [26.1.0](./statuemenus-common/26.1.0)
 - [26.2.0](./statuemenus-common/26.2.0)
 - [26.3.0](./statuemenus-common/26.3.0)
-- [26.4.0](./statuemenus-common/26.4.0)
+- [26.4.1](./statuemenus-common/26.4.1)
 </details>
 
 <details>
@@ -58,6 +58,7 @@
 - [26.2.0](./statuemenus-common/26.2.0)
 - [26.3.0](./statuemenus-common/26.3.0)
 - [26.4.0](./statuemenus-common/26.4.0)
+- [26.4.1](./statuemenus-common/26.4.1)
 </details>
 
 ### [`statuemenus-fabric`](./statuemenus-fabric)
@@ -79,7 +80,7 @@
 - [26.1.0](./statuemenus-fabric/26.1.0)
 - [26.2.0](./statuemenus-fabric/26.2.0)
 - [26.3.0](./statuemenus-fabric/26.3.0)
-- [26.4.0](./statuemenus-fabric/26.4.0)
+- [26.4.1](./statuemenus-fabric/26.4.1)
 </details>
 
 <details>
@@ -115,6 +116,7 @@
 - [26.2.0](./statuemenus-fabric/26.2.0)
 - [26.3.0](./statuemenus-fabric/26.3.0)
 - [26.4.0](./statuemenus-fabric/26.4.0)
+- [26.4.1](./statuemenus-fabric/26.4.1)
 </details>
 
 ### [`statuemenus-forge`](./statuemenus-forge)
@@ -151,7 +153,7 @@
 - [26.1.0](./statuemenus-neoforge/26.1.0)
 - [26.2.0](./statuemenus-neoforge/26.2.0)
 - [26.3.0](./statuemenus-neoforge/26.3.0)
-- [26.4.0](./statuemenus-neoforge/26.4.0)
+- [26.4.1](./statuemenus-neoforge/26.4.1)
 </details>
 
 <details>
@@ -187,6 +189,7 @@
 - [26.2.0](./statuemenus-neoforge/26.2.0)
 - [26.3.0](./statuemenus-neoforge/26.3.0)
 - [26.4.0](./statuemenus-neoforge/26.4.0)
+- [26.4.1](./statuemenus-neoforge/26.4.1)
 </details>
 
 </details>

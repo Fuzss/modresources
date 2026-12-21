@@ -23,7 +23,7 @@
 - [26.1.0](./diagonalblocks-common/26.1.0)
 - [26.2.0](./diagonalblocks-common/26.2.0)
 - [26.3.0](./diagonalblocks-common/26.3.0)
-- [26.4.0](./diagonalblocks-common/26.4.0)
+- [26.4.1](./diagonalblocks-common/26.4.1)
 </details>
 
 <details>
@@ -61,6 +61,7 @@
 - [26.2.0](./diagonalblocks-common/26.2.0)
 - [26.3.0](./diagonalblocks-common/26.3.0)
 - [26.4.0](./diagonalblocks-common/26.4.0)
+- [26.4.1](./diagonalblocks-common/26.4.1)
 </details>
 
 ### [`diagonalblocks-fabric`](./diagonalblocks-fabric)
@@ -83,7 +84,7 @@
 - [26.1.0](./diagonalblocks-fabric/26.1.0)
 - [26.2.0](./diagonalblocks-fabric/26.2.0)
 - [26.3.0](./diagonalblocks-fabric/26.3.0)
-- [26.4.0](./diagonalblocks-fabric/26.4.0)
+- [26.4.1](./diagonalblocks-fabric/26.4.1)
 </details>
 
 <details>
@@ -121,6 +122,7 @@
 - [26.2.0](./diagonalblocks-fabric/26.2.0)
 - [26.3.0](./diagonalblocks-fabric/26.3.0)
 - [26.4.0](./diagonalblocks-fabric/26.4.0)
+- [26.4.1](./diagonalblocks-fabric/26.4.1)
 </details>
 
 ### [`diagonalblocks-forge`](./diagonalblocks-forge)
@@ -167,7 +169,7 @@
 - [26.1.0](./diagonalblocks-neoforge/26.1.0)
 - [26.2.0](./diagonalblocks-neoforge/26.2.0)
 - [26.3.0](./diagonalblocks-neoforge/26.3.0)
-- [26.4.0](./diagonalblocks-neoforge/26.4.0)
+- [26.4.1](./diagonalblocks-neoforge/26.4.1)
 </details>
 
 <details>
@@ -198,6 +200,7 @@
 - [26.2.0](./diagonalblocks-neoforge/26.2.0)
 - [26.3.0](./diagonalblocks-neoforge/26.3.0)
 - [26.4.0](./diagonalblocks-neoforge/26.4.0)
+- [26.4.1](./diagonalblocks-neoforge/26.4.1)
 </details>
 
 </details>
