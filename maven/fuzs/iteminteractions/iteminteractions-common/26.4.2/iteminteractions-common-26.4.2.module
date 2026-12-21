@@ -1,0 +1,126 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "fuzs.iteminteractions",
+    "module": "iteminteractions-common",
+    "version": "26.4.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "fuzs.puzzleslib",
+          "module": "puzzleslib-common",
+          "version": {
+            "requires": "26.4.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "iteminteractions-common-26.4.2.jar",
+          "url": "iteminteractions-common-26.4.2.jar",
+          "size": 220799,
+          "sha512": "c74f378a317518fe6b6b4f9ea8c2123c9b7cd71f0530b45bca1d475bd2bbd10d51b3ef02d017acfff18c212c477a6902ac10cb49fcb8881a28fe41adb138b79a",
+          "sha256": "d994c30430896f0b3536b6a387da6db483d32c389aade1bf4d78feb991af0f5e",
+          "sha1": "28d44a0b1d57dc5beddfa8d8905a84fe46b12cba",
+          "md5": "c6b8dce8e1a169a82c9ad7e0a73f6670"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "iteminteractions-common-26.4.2.jar",
+          "url": "iteminteractions-common-26.4.2.jar",
+          "size": 220799,
+          "sha512": "c74f378a317518fe6b6b4f9ea8c2123c9b7cd71f0530b45bca1d475bd2bbd10d51b3ef02d017acfff18c212c477a6902ac10cb49fcb8881a28fe41adb138b79a",
+          "sha256": "d994c30430896f0b3536b6a387da6db483d32c389aade1bf4d78feb991af0f5e",
+          "sha1": "28d44a0b1d57dc5beddfa8d8905a84fe46b12cba",
+          "md5": "c6b8dce8e1a169a82c9ad7e0a73f6670"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "iteminteractions-common-26.4.2-sources.jar",
+          "url": "iteminteractions-common-26.4.2-sources.jar",
+          "size": 120352,
+          "sha512": "9dd56603a3e477f92e922d058d8a027176c48d8b4817540e091dcf03f8db79c37966aefcfe38afced4486be9d04da6d5ffb6924f06ea13fd3e9e468dbca189dc",
+          "sha256": "fc31384fd0aa30f83dcd604b65df1644a58d4ba39d8a7634e0422c17b2da5ecc",
+          "sha1": "cfd1d7ec7416ac11092f621a6302204cdf90a628",
+          "md5": "50c30e115a4ba236c97a4bdcdc0ff83c"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "iteminteractions-common-26.4.2-javadoc.jar",
+          "url": "iteminteractions-common-26.4.2-javadoc.jar",
+          "size": 4523338,
+          "sha512": "61f1a8d7e23c61cba4f1a1bcc060b90b843612b87efb33af1f3e0ee7c4ef5e259901d677e1b37166dc44fe425bad31cc8b778a48b89e19e4ec11d98e63cc520e",
+          "sha256": "a34531d8f108458fa11a0c5bf73c5da4b1e471682ca34ec158c3835b39b0968c",
+          "sha1": "d70263665801a6c1fa71006dd728b5fea3f0a562",
+          "md5": "41826f615852332fa40b959caeb04149"
+        }
+      ]
+    },
+    {
+      "name": "accessTransformersElements",
+      "attributes": {
+        "org.gradle.category": "accesstransformer"
+      },
+      "files": [
+        {
+          "name": "iteminteractions-common-26.4.2-accesstransformer.cfg",
+          "url": "iteminteractions-common-26.4.2-accesstransformer.cfg",
+          "size": 0,
+          "sha512": "cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+          "md5": "d41d8cd98f00b204e9800998ecf8427e"
+        }
+      ]
+    }
+  ]
+}
