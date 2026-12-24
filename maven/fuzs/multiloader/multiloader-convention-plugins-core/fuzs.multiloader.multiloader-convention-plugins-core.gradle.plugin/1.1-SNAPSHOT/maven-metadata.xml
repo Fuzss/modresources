@@ -3,16 +3,16 @@
   <groupId>fuzs.multiloader.multiloader-convention-plugins-core</groupId>
   <artifactId>fuzs.multiloader.multiloader-convention-plugins-core.gradle.plugin</artifactId>
   <versioning>
-    <lastUpdated>20261209104002</lastUpdated>
+    <lastUpdated>20261224123816</lastUpdated>
     <snapshot>
-      <timestamp>20261209.104002</timestamp>
-      <buildNumber>44</buildNumber>
+      <timestamp>20261224.123816</timestamp>
+      <buildNumber>45</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>1.1-20261209.104002-44</value>
-        <updated>20261209104002</updated>
+        <value>1.1-20261224.123816-45</value>
+        <updated>20261224123816</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>

@@ -3,8 +3,8 @@
   <groupId>fuzs.multiloader.multiloader-convention-plugins-fabric-platform</groupId>
   <artifactId>fuzs.multiloader.multiloader-convention-plugins-fabric-platform.gradle.plugin</artifactId>
   <versioning>
-    <latest>1.2-SNAPSHOT</latest>
-    <release>1.2.3</release>
+    <latest>1.1-SNAPSHOT</latest>
+    <release>1.1.44</release>
     <versions>
       <version>1.1.23</version>
       <version>1.1-SNAPSHOT</version>
@@ -33,7 +33,8 @@
       <version>1.1.43</version>
       <version>1.2.2</version>
       <version>1.2.3</version>
+      <version>1.1.44</version>
     </versions>
-    <lastUpdated>20261224123549</lastUpdated>
+    <lastUpdated>20261224123817</lastUpdated>
   </versioning>
 </metadata>
